@@ -9,6 +9,16 @@
       "z": "703"
     }
   },
+  "skt": {
+    "name": "Silver Knight's Tomb",
+    "description": "Before you stands a gate, leading deep into the surviving ruins of Isharist. The Teal Spirit waits within...",
+    "poi": null,
+    "coordinates": {
+      "x": "-1530",
+      "y": "9",
+      "z": "1702"
+    }
+  },
   "cyan": {
     "name": "Cyan Dungeon",
     "description": "Deep below the ground lies an abandoned mineshaft, stained with secrets long forgotten. For what is a greater folly of man than the sin of greed?",
@@ -29,6 +39,16 @@
       "z": "394"
     }
   },
+  "reverie": {
+    "name": "Malevolent Reverie",
+    "description": null,
+    "poi": "★ Verdant Fortress?",
+    "coordinates": {
+      "x": "916",
+      "y": "106",
+      "z": "182"
+    }
+  },
   "light_gray": {
     "name": "Light Gray Dungeon",
     "description": "Hidden within a citadel; hidden within a mirror. Alutana's palace stands strong.",
@@ -39,24 +59,14 @@
       "z": "3"
     }
   },
-  "roguelike": {
-    "name": "Ephemeral Corridors",
-    "description": null,
-    "poi": "★ Anthill",
+  "hexfall": {
+    "name": "Hexfall",
+    "description": "The time has come to face the head of the witches, the dryad Hycenea, who wishes to claim the Blue Wool from you. Do you have it within you to hold her back from her love?",
+    "poi": "★ Locum Vernantia",
     "coordinates": {
-      "x": "819",
-      "y": "110",
-      "z": "209"
-    }
-  },
-  "fortune": {
-    "name": "Wanderer's Fortune",
-    "description": "Fortune favors the bold, but whom does she prefer when only cowards remain?",
-    "poi": null,
-    "coordinates": {
-      "x": "-86",
-      "y": "36",
-      "z": "-843"
+      "x": "-770",
+      "y": "11",
+      "z": "-651"
     }
   },
   "white": {
@@ -69,14 +79,14 @@
       "z": "-109"
     }
   },
-  "light_blue": {
-    "name": "Light Blue Dungeon",
-    "description": "There must be secrets hiding within this ancient place.",
-    "poi": "★ Creeper Farm",
+  "blue": {
+    "name": "Blue Dungeon",
+    "description": "Hidden within a Fortress; hidden within a prison. Hycenea's chains stay bound.",
+    "poi": "★ Coven Fortress",
     "coordinates": {
-      "x": "797",
-      "y": "174",
-      "z": "-317"
+      "x": "-531",
+      "y": "176",
+      "z": "-387"
     }
   },
   "pink": {
@@ -89,24 +99,24 @@
       "z": "680"
     }
   },
-  "blue": {
-    "name": "Blue Dungeon",
-    "description": "Hidden within a Fortress; hidden within a prison. Hycenea's chains stay bound.",
-    "poi": "★ Coven Fortress",
+  "r1bonus": {
+    "name": "The Black Willows",
+    "description": "A lost grove stretches before you, filled with riches.",
+    "poi": "★ Cave of Secrets",
     "coordinates": {
-      "x": "-531",
-      "y": "176",
-      "z": "-387"
+      "x": "458",
+      "y": "74",
+      "z": "-103"
     }
   },
-  "magenta": {
-    "name": "Magenta Dungeon",
-    "description": "From the depths, you can feel a sickness pouring. What lies below?",
-    "poi": "★ Grand Maw",
+  "light_blue": {
+    "name": "Light Blue Dungeon",
+    "description": "There must be secrets hiding within this ancient place.",
+    "poi": "★ Creeper Farm",
     "coordinates": {
-      "x": "350",
-      "y": "71",
-      "z": "82"
+      "x": "797",
+      "y": "174",
+      "z": "-317"
     }
   },
   "brown": {
@@ -119,24 +129,14 @@
       "z": "19"
     }
   },
-  "skt": {
-    "name": "Silver Knight's Tomb",
-    "description": "Before you stands a gate, leading deep into the surviving ruins of Isharist. The Teal Spirit waits within...",
-    "poi": null,
+  "purple": {
+    "name": "Purple Dungeon",
+    "description": "Below the mythical island of Corsair's Claw, the legendary pirate Varcosa awaits you.",
+    "poi": "★ Corsair's Claw",
     "coordinates": {
-      "x": "-1530",
-      "y": "9",
-      "z": "1702"
-    }
-  },
-  "yellow": {
-    "name": "Yellow Dungeon",
-    "description": "The seasons rage before you, a curse on the Sons of the Forest. Can you overcome them?",
-    "poi": "★ Cursed Forest",
-    "coordinates": {
-      "x": "1100",
-      "y": "104",
-      "z": "60"
+      "x": "551",
+      "y": "81",
+      "z": "1405"
     }
   },
   "fred": {
@@ -149,24 +149,14 @@
       "z": "-495"
     }
   },
-  "r1bonus": {
-    "name": "The Black Willows",
-    "description": "A lost grove stretches before you, filled with riches.",
-    "poi": "★ Cave of Secrets",
+  "magenta": {
+    "name": "Magenta Dungeon",
+    "description": "From the depths, you can feel a sickness pouring. What lies below?",
+    "poi": "★ Grand Maw",
     "coordinates": {
-      "x": "458",
-      "y": "74",
-      "z": "-103"
-    }
-  },
-  "depths": {
-    "name": "Darkest Depths",
-    "description": "Far, far below the waves lies a disturbance, a tear into our world. What possibly could have caused this?",
-    "poi": null,
-    "coordinates": {
-      "x": "-702",
-      "y": "9",
-      "z": "-186"
+      "x": "350",
+      "y": "71",
+      "z": "82"
     }
   },
   "zenith": {
@@ -179,6 +169,16 @@
       "z": "625"
     }
   },
+  "depths": {
+    "name": "Darkest Depths",
+    "description": "Far, far below the waves lies a disturbance, a tear into our world. What possibly could have caused this?",
+    "poi": null,
+    "coordinates": {
+      "x": "-702",
+      "y": "9",
+      "z": "-186"
+    }
+  },
   "teal": {
     "name": "Echoes of Oblivion",
     "description": "Having passed through the Sacrarium of Aeons, a strange place lost to time now sits before you.",
@@ -187,6 +187,16 @@
       "x": "-860",
       "y": "32",
       "z": "-450"
+    }
+  },
+  "yellow": {
+    "name": "Yellow Dungeon",
+    "description": "The seasons rage before you, a curse on the Sons of the Forest. Can you overcome them?",
+    "poi": "★ Cursed Forest",
+    "coordinates": {
+      "x": "1100",
+      "y": "104",
+      "z": "60"
     }
   },
   "labs": {
@@ -199,16 +209,6 @@
       "z": "-87"
     }
   },
-  "purple": {
-    "name": "Purple Dungeon",
-    "description": "Below the mythical island of Corsair's Claw, the legendary pirate Varcosa awaits you.",
-    "poi": "★ Corsair's Claw",
-    "coordinates": {
-      "x": "551",
-      "y": "81",
-      "z": "1405"
-    }
-  },
   "forum": {
     "name": "The Fallen Forum",
     "description": "Having passed through the time itself in the ruins of the Congress, the Fallen Forum awaits.",
@@ -219,14 +219,14 @@
       "z": "525"
     }
   },
-  "orange": {
-    "name": "Orange Dungeon",
-    "description": "You discovered a lost outpost of the Tlaxans, hiding more than just loot...",
-    "poi": "★ Abandoned Tunnels",
+  "fortune": {
+    "name": "Wanderer's Fortune",
+    "description": "Fortune favors the bold, but whom does she prefer when only cowards remain?",
+    "poi": null,
     "coordinates": {
-      "x": "109",
-      "y": "79",
-      "z": "143"
+      "x": "-86",
+      "y": "36",
+      "z": "-843"
     }
   },
   "indigo": {
@@ -239,24 +239,24 @@
       "z": "784"
     }
   },
-  "reverie": {
-    "name": "Malevolent Reverie",
+  "roguelike": {
+    "name": "Ephemeral Corridors",
     "description": null,
-    "poi": "★ Verdant Fortress?",
+    "poi": "★ Anthill",
     "coordinates": {
-      "x": "916",
-      "y": "106",
-      "z": "182"
+      "x": "819",
+      "y": "110",
+      "z": "209"
     }
   },
-  "hexfall": {
-    "name": "Hexfall",
-    "description": "The time has come to face the head of the witches, the dryad Hycenea, who wishes to claim the Blue Wool from you. Do you have it within you to hold her back from her love?",
-    "poi": "★ Locum Vernantia",
+  "orange": {
+    "name": "Orange Dungeon",
+    "description": "You discovered a lost outpost of the Tlaxans, hiding more than just loot...",
+    "poi": "★ Abandoned Tunnels",
     "coordinates": {
-      "x": "-770",
-      "y": "11",
-      "z": "-651"
+      "x": "109",
+      "y": "79",
+      "z": "143"
     }
   }
 }

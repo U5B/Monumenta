@@ -633,10 +633,14 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Guillotine Wings",
-    "power": 2,
+    "power": 3,
     "base_item": "Amethyst Shard",
     "release_status": "public",
     "stats": {
+      "tactical_maneuver_damage_percent": {
+        "locked": false,
+        "value": 25
+      },
       "tactical_maneuver_cooldown_refund_percent": {
         "locked": false,
         "value": 50
@@ -647,7 +651,7 @@
       },
       "tactical_maneuver_charges_flat": {
         "locked": false,
-        "value": -2
+        "value": -1
       }
     },
     "type": "Charm",
@@ -1892,11 +1896,11 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Peakborn Windchime",
-    "power": 1,
+    "power": 2,
     "base_item": "Bell",
     "release_status": "public",
     "stats": {
-      "gale_shot_size_percent": {
+      "slipstream_radius_percent": {
         "locked": false,
         "value": 25
       },
@@ -2296,25 +2300,17 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Tradesman's Cape",
-    "power": 2,
+    "power": 3,
     "base_item": "Black Carpet",
     "release_status": "public",
     "stats": {
-      "tactical_maneuver_charges_flat": {
+      "deadeye_base_damage_amplifier_percent": {
         "locked": false,
-        "value": 1
+        "value": 30
       },
-      "tactical_maneuver_weakness_duration_flat": {
+      "deadeye_damage_amplifier_per_block_percent": {
         "locked": false,
-        "value": 1
-      },
-      "tactical_maneuver_stagger_duration_flat": {
-        "locked": false,
-        "value": 1
-      },
-      "tactical_maneuver_weakness_amplifier_percent": {
-        "locked": false,
-        "value": 10
+        "value": -3.5
       }
     },
     "type": "Charm",
@@ -3031,7 +3027,7 @@
     "region": "Ring",
     "tier": "Artifact",
     "name": "Core Collapse",
-    "power": 2,
+    "power": 3,
     "base_item": "Blackstone",
     "release_status": "public",
     "stats": {
@@ -3048,8 +3044,8 @@
         "value": 70
       },
       "wind_bomb_damage_percent": {
-        "locked": true,
-        "value": -50
+        "locked": false,
+        "value": -40
       }
     },
     "type": "Charm",
@@ -4151,24 +4147,6 @@
       "spell_power_base": 20
     }
   },
-  "Focused Barrage Charm": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Focused Barrage Charm",
-    "power": 3,
-    "base_item": "Blaze Rod",
-    "release_status": "public",
-    "stats": {
-      "quiver_storm_damage_percent": {
-        "locked": false,
-        "value": 20
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
-  },
   "Focused Charm of Dominion": {
     "location": "Architect's Ring",
     "locationId": "ring",
@@ -4249,24 +4227,6 @@
     },
     "lore": "A strange glowing crystal\nthat sparks with lightning."
   },
-  "Greater Barrage Charm": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Greater Barrage Charm",
-    "power": 2,
-    "base_item": "Blaze Rod",
-    "release_status": "public",
-    "stats": {
-      "quiver_storm_damage_percent": {
-        "locked": false,
-        "value": 10
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
-  },
   "Greater Charm of Dominion": {
     "location": "Architect's Ring",
     "locationId": "ring",
@@ -4318,24 +4278,6 @@
       "magic_damage_percent": 15,
       "agility": 3.5
     }
-  },
-  "Lesser Barrage Charm": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Lesser Barrage Charm",
-    "power": 1,
-    "base_item": "Blaze Rod",
-    "release_status": "public",
-    "stats": {
-      "quiver_storm_damage_percent": {
-        "locked": false,
-        "value": 5
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
   },
   "Lesser Charm of Dominion": {
     "location": "Architect's Ring",
@@ -4673,28 +4615,6 @@
     "type": "Misc",
     "stats": {},
     "lore": "It bears the mark of those\nwho pledge loyalty to the Pharaoh."
-  },
-  "Swift Barrage Charm": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Swift Barrage Charm",
-    "power": 2,
-    "base_item": "Blaze Rod",
-    "release_status": "public",
-    "stats": {
-      "quiver_storm_damage_percent": {
-        "locked": false,
-        "value": 5
-      },
-      "quiver_storm_arrow_delay_percent": {
-        "locked": false,
-        "value": -25
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
   },
   "Uncharged C.A.L.D.E.R. Dimensional Wand": {
     "location": "Celsian Isles",
@@ -5660,25 +5580,29 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Limber Claw",
-    "power": 1,
+    "power": 3,
     "base_item": "Bone",
     "release_status": "public",
     "stats": {
-      "steel_trap_damage_percent": {
+      "gale_shot_aspect_amplifier_flat": {
         "locked": false,
-        "value": 25
+        "value": 2
       },
-      "steel_trap_enhancement_knockback_percent": {
+      "gale_shot_full_effectiveness_range_flat": {
+        "locked": false,
+        "value": 4
+      },
+      "gale_shot_size_percent": {
         "locked": false,
         "value": 100
       },
-      "steel_trap_priming_duration_percent": {
-        "locked": false,
-        "value": -50
+      "gale_shot_damage_multiplier_percent": {
+        "locked": true,
+        "value": -40
       },
-      "steel_trap_charges_flat": {
-        "locked": false,
-        "value": -1
+      "gale_shot_flat_damage_percent": {
+        "locked": true,
+        "value": -40
       }
     },
     "type": "Charm",
@@ -5874,28 +5798,6 @@
     "stats": {},
     "lore": "* Quest Item *\n#Q103nI01"
   },
-  "Focused Charm of the Tempest": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Focused Charm of the Tempest",
-    "power": 3,
-    "base_item": "Bone Meal",
-    "release_status": "public",
-    "stats": {
-      "gale_shot_damage_multiplier_percent": {
-        "locked": false,
-        "value": 20
-      },
-      "gale_shot_flat_damage_percent": {
-        "locked": false,
-        "value": 20
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
-  },
   "Forgotten Ashes": {
     "location": "Valley of Forgotten Pharaohs",
     "locationId": "gray",
@@ -5913,28 +5815,6 @@
     "stats": {},
     "lore": "Epic Crafting Material\nEmpires become ruins, ruins become ashes,\nand ashes become forgotten."
   },
-  "Greater Charm of the Tempest": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Greater Charm of the Tempest",
-    "power": 2,
-    "base_item": "Bone Meal",
-    "release_status": "public",
-    "stats": {
-      "gale_shot_damage_multiplier_percent": {
-        "locked": false,
-        "value": 10
-      },
-      "gale_shot_flat_damage_percent": {
-        "locked": false,
-        "value": 10
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
-  },
   "Leg Cast": {
     "mmlore": [
       "<!italic><!underlined><!strikethrough><!bold><!obfuscated><light_purple>* Quest Item *",
@@ -5946,54 +5826,6 @@
     "type": "Misc",
     "stats": {},
     "lore": "* Quest Item *\n#Q43I02"
-  },
-  "Lesser Charm of the Tempest": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Lesser Charm of the Tempest",
-    "power": 1,
-    "base_item": "Bone Meal",
-    "release_status": "public",
-    "stats": {
-      "gale_shot_damage_multiplier_percent": {
-        "locked": false,
-        "value": 5
-      },
-      "gale_shot_flat_damage_percent": {
-        "locked": false,
-        "value": 5
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
-  },
-  "Sedated Charm of the Tempest": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Sedated Charm of the Tempest",
-    "power": 3,
-    "base_item": "Bone Meal",
-    "release_status": "public",
-    "stats": {
-      "gale_shot_damage_multiplier_percent": {
-        "locked": false,
-        "value": 10
-      },
-      "gale_shot_flat_damage_percent": {
-        "locked": false,
-        "value": 10
-      },
-      "gale_shot_slowness_duration_flat": {
-        "locked": false,
-        "value": 2
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
   },
   "A Revelation On Knowledge Itself": {
     "location": "Celsian Isles",
@@ -7417,8 +7249,8 @@
       "fire_aspect": 1,
       "piercing": 1,
       "unbreaking": 3,
-      "projectile_speed_base": 1.5,
-      "projectile_damage_base": 27
+      "projectile_damage_base": 27,
+      "projectile_speed_base": 1.1
     },
     "lore": "'Pierce the flesh, and the bones\nwill follow.' - Hawk Proverb"
   },
@@ -7441,8 +7273,8 @@
       "fire_aspect": 2,
       "piercing": 1,
       "unbreaking": 3,
-      "projectile_speed_base": 1.5,
-      "projectile_damage_base": 27.5
+      "projectile_damage_base": 27.5,
+      "projectile_speed_base": 1.1
     },
     "lore": "'Pierce the flesh, and the bones\nwill follow.' - Hawk Proverb"
   },
@@ -7465,8 +7297,8 @@
       "fire_aspect": 2,
       "piercing": 1,
       "unbreaking": 4,
-      "projectile_speed_base": 1.5,
-      "projectile_damage_base": 28.5
+      "projectile_damage_base": 28.5,
+      "projectile_speed_base": 1.1
     },
     "lore": "'Pierce the flesh, and the bones\nwill follow.' - Hawk Proverb"
   },
@@ -7489,8 +7321,8 @@
       "fire_aspect": 2,
       "piercing": 1,
       "unbreaking": 5,
-      "projectile_speed_base": 1.5,
-      "projectile_damage_base": 29
+      "projectile_damage_base": 29,
+      "projectile_speed_base": 1.1
     },
     "lore": "'Pierce the flesh, and the bones\nwill follow.' - Hawk Proverb"
   },
@@ -8358,10 +8190,10 @@
     "type": "Bow",
     "stats": {
       "curse_of_irreparability": 1,
-      "unbreaking": 4,
       "infinity": 1,
-      "projectile_damage_base": 16,
-      "projectile_speed_base": 1.2
+      "unbreaking": 4,
+      "projectile_speed_base": 1.2,
+      "projectile_damage_base": 15
     },
     "lore": "When supply chains ran thin, the\nEastern wardens sought other methods\nthan fletching."
   },
@@ -8524,11 +8356,11 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
-      "unbreaking": 2,
-      "point_blank": 8,
       "ice_aspect": 2,
-      "projectile_damage_base": 14,
-      "projectile_speed_base": 0.6
+      "point_blank": 8,
+      "unbreaking": 2,
+      "projectile_speed_base": 0.6,
+      "projectile_damage_base": 15
     },
     "lore": "When it finally comprehended its isolation,\nit began to multiply. One mind. One soul.\nOne million strong."
   },
@@ -8587,11 +8419,11 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
-      "point_blank": 3,
+      "point_blank": 4,
       "punch": 2,
       "unbreaking": 4,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 27
+      "projectile_damage_base": 30,
+      "projectile_speed_base": 0.5
     },
     "lore": "The automatons within the Machine carry\na variety of tools, each purpose-built\nfor their role in the grand factory.\nTheir efficiency, however, does not make them\npoor weapons in a pinch."
   },
@@ -8613,11 +8445,11 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
-      "point_blank": 3,
+      "point_blank": 4,
       "punch": 2,
       "unbreaking": 4,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 27.5
+      "projectile_damage_base": 30.5,
+      "projectile_speed_base": 0.5
     },
     "lore": "The automatons within the Machine carry\na variety of tools, each purpose-built\nfor their role in the grand factory.\nTheir efficiency, however, does not make them\npoor weapons in a pinch."
   },
@@ -8639,11 +8471,11 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
-      "point_blank": 4,
+      "point_blank": 5,
       "punch": 2,
       "unbreaking": 5,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 28
+      "projectile_damage_base": 31,
+      "projectile_speed_base": 0.5
     },
     "lore": "The automatons within the Machine carry\na variety of tools, each purpose-built\nfor their role in the grand factory.\nTheir efficiency, however, does not make them\npoor weapons in a pinch."
   },
@@ -8701,11 +8533,12 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
+      "bleeding": 2,
       "decay": 8,
       "unbreaking": 3,
       "projectile_speed_base": 1,
       "magic_damage_percent": 15,
-      "projectile_damage_base": 18.5
+      "projectile_damage_base": 26.5
     },
     "lore": "A brutal bow, made from twisting roots\nand the heartstrings of those who fell\nill of the Mycelia."
   },
@@ -8725,11 +8558,12 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
+      "bleeding": 2,
       "decay": 10,
       "unbreaking": 3,
       "projectile_speed_base": 1,
       "magic_damage_percent": 15,
-      "projectile_damage_base": 19
+      "projectile_damage_base": 27
     },
     "lore": "A brutal bow, made from twisting roots\nand the heartstrings of those who fell\nill of the Mycelia."
   },
@@ -8749,11 +8583,12 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
+      "bleeding": 2,
       "decay": 11,
       "unbreaking": 3,
       "projectile_speed_base": 1,
       "magic_damage_percent": 15,
-      "projectile_damage_base": 19.5
+      "projectile_damage_base": 27.5
     },
     "lore": "A brutal bow, made from twisting roots\nand the heartstrings of those who fell\nill of the Mycelia."
   },
@@ -8773,11 +8608,12 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
+      "bleeding": 2,
       "decay": 12,
       "unbreaking": 4,
       "projectile_speed_base": 1,
       "magic_damage_percent": 15,
-      "projectile_damage_base": 20
+      "projectile_damage_base": 28
     },
     "lore": "A brutal bow, made from twisting roots\nand the heartstrings of those who fell\nill of the Mycelia."
   },
@@ -8797,11 +8633,12 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
+      "bleeding": 2,
       "decay": 16,
       "unbreaking": 5,
       "projectile_speed_base": 1,
       "magic_damage_percent": 15,
-      "projectile_damage_base": 20
+      "projectile_damage_base": 28
     },
     "lore": "A brutal bow, made from twisting roots\nand the heartstrings of those who fell\nill of the Mycelia."
   },
@@ -8989,8 +8826,8 @@
       "shielding": 1,
       "stamina": 3,
       "sustenance": 1,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 25
+      "projectile_damage_base": 25,
+      "projectile_speed_base": 0.8
     },
     "lore": "Silver Knight Ppanvel tore through the tangled\nfen of the Wolfswood. The ground was stained\nwith glistening lifeblood. He had to hurry. The\nGreat Wolf, Harrakfar, could heal swiftly and\nwould outlast him if he didn't finish his hunt soon."
   },
@@ -9017,8 +8854,8 @@
       "shielding": 1,
       "stamina": 3,
       "sustenance": 1,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 26
+      "projectile_damage_base": 26,
+      "projectile_speed_base": 0.8
     },
     "lore": "Silver Knight Ppanvel tore through the tangled\nfen of the Wolfswood. The ground was stained\nwith glistening lifeblood. He had to hurry. The\nGreat Wolf, Harrakfar, could heal swiftly and\nwould outlast him if he didn't finish his hunt soon."
   },
@@ -9046,7 +8883,7 @@
       "stamina": 3,
       "sustenance": 1,
       "projectile_damage_base": 26.5,
-      "projectile_speed_base": 1.2
+      "projectile_speed_base": 0.8
     },
     "lore": "Silver Knight Ppanvel tore through the tangled\nfen of the Wolfswood. The ground was stained\nwith glistening lifeblood. He had to hurry. The\nGreat Wolf, Harrakfar, could heal swiftly and\nwould outlast him if he didn't finish his hunt soon."
   },
@@ -9192,7 +9029,7 @@
       "thunder_aspect": 3,
       "unbreakable": 1,
       "projectile_speed_base": 1.3,
-      "projectile_damage_base": 29
+      "projectile_damage_base": 30
     },
     "lore": "Kaul's anger still lingers, even\nin slumber, a pain felt by all\nattuned to nature."
   },
@@ -9219,7 +9056,7 @@
       "thunder_aspect": 3,
       "unbreakable": 1,
       "projectile_speed_base": 1.3,
-      "projectile_damage_base": 30
+      "projectile_damage_base": 32
     },
     "lore": "Kaul's anger still lingers, even\nin slumber, a pain felt by all\nattuned to nature."
   },
@@ -9246,7 +9083,7 @@
       "thunder_aspect": 3,
       "unbreakable": 1,
       "projectile_speed_base": 1.3,
-      "projectile_damage_base": 30
+      "projectile_damage_base": 32
     },
     "lore": "Kaul's anger still lingers, even\nin slumber, a pain felt by all\nattuned to nature."
   },
@@ -9264,14 +9101,15 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
+      "decay": 6,
       "knockback": 2,
       "punch": 2,
       "slayer": 2,
       "unbreaking": 2,
       "projectile_speed_base": 1.2,
-      "projectile_damage_base": 22,
       "attack_damage_base": 8,
-      "attack_speed_base": 1.8
+      "attack_speed_base": 1.8,
+      "projectile_damage_base": 15
     },
     "lore": "It emanates a foul stench - hopefully\nto keep the scarabs away."
   },
@@ -9365,11 +9203,11 @@
     "type": "Bow",
     "stats": {
       "explosive": 2,
-      "first_strike": 2,
+      "first_strike": 3,
       "mending": 1,
       "thunder_aspect": 3,
-      "projectile_speed_base": 3,
-      "projectile_damage_base": 26
+      "projectile_damage_base": 26,
+      "projectile_speed_base": 2
     },
     "lore": "In time, all light will die. That time grows ever\ncloser as the Empty One draws nearer to\nfreedom."
   },
@@ -9390,11 +9228,11 @@
     "type": "Bow",
     "stats": {
       "explosive": 3,
-      "first_strike": 2,
+      "first_strike": 3,
       "mending": 1,
       "thunder_aspect": 3,
-      "projectile_speed_base": 3,
-      "projectile_damage_base": 27
+      "projectile_damage_base": 27,
+      "projectile_speed_base": 2
     },
     "lore": "In time, all light will die. That time grows ever\ncloser as the Empty One draws nearer to\nfreedom."
   },
@@ -9414,9 +9252,9 @@
     "stats": {
       "decay": 3,
       "unbreaking": 2,
-      "speed_percent": -10,
-      "projectile_speed_base": 0.8,
-      "projectile_damage_base": 15
+      "projectile_damage_base": 15,
+      "projectile_speed_base": 0.7,
+      "speed_percent": -15
     },
     "lore": "The vile venom comes from\nthe user's soul."
   },
@@ -9717,11 +9555,11 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
-      "unbreaking": 1,
-      "punch": 1,
       "point_blank": 5,
+      "punch": 1,
+      "unbreaking": 1,
       "projectile_damage_base": 16,
-      "projectile_speed_base": 1
+      "projectile_speed_base": 0.8
     },
     "lore": "A raging current consumes all\nthat stands in its path."
   },
@@ -9844,7 +9682,7 @@
       "wind_aspect": 2,
       "speed_percent": 10,
       "projectile_speed_base": 1.8,
-      "projectile_damage_base": 27
+      "projectile_damage_base": 30
     },
     "lore": "The crisp breeze on the cliffs was\na constant reminder that, while\nhidden, the Architect still watched\nover the Silvari."
   },
@@ -9870,7 +9708,7 @@
       "wind_aspect": 2,
       "speed_percent": 11,
       "projectile_speed_base": 2,
-      "projectile_damage_base": 27.5
+      "projectile_damage_base": 30.5
     },
     "lore": "The crisp breeze on the cliffs was\na constant reminder that, while\nhidden, the Architect still watched\nover the Silvari."
   },
@@ -9896,7 +9734,7 @@
       "wind_aspect": 3,
       "speed_percent": 12,
       "projectile_speed_base": 2,
-      "projectile_damage_base": 28.5
+      "projectile_damage_base": 31.5
     },
     "lore": "The crisp breeze on the cliffs was\na constant reminder that, while\nhidden, the Architect still watched\nover the Silvari."
   },
@@ -9922,7 +9760,7 @@
       "wind_aspect": 3,
       "speed_percent": 13,
       "projectile_speed_base": 2,
-      "projectile_damage_base": 29.5
+      "projectile_damage_base": 32.5
     },
     "lore": "The crisp breeze on the cliffs was\na constant reminder that, while\nhidden, the Architect still watched\nover the Silvari."
   },
@@ -9948,7 +9786,7 @@
       "wind_aspect": 3,
       "speed_percent": 14,
       "projectile_speed_base": 2,
-      "projectile_damage_base": 30
+      "projectile_damage_base": 33
     },
     "lore": "The crisp breeze on the cliffs was\na constant reminder that, while\nhidden, the Architect still watched\nover the Silvari."
   },
@@ -13532,10 +13370,11 @@
     "stats": {
       "feather_falling": 1,
       "reflexes": 1,
-      "unbreakable": 1,
       "regeneration": 4,
+      "unbreakable": 1,
       "agility": 6.5,
-      "max_health_percent": -10
+      "max_health_percent": -10,
+      "speed_percent": 10
     },
     "lore": "As his actions caught up to his legend,\nZanil came to repent for his crimes."
   },
@@ -13556,10 +13395,11 @@
     "stats": {
       "feather_falling": 2,
       "reflexes": 1,
-      "unbreakable": 1,
       "regeneration": 4,
+      "unbreakable": 1,
       "agility": 7,
-      "max_health_percent": -10
+      "max_health_percent": -10,
+      "speed_percent": 10
     },
     "lore": "As his actions caught up to his legend,\nZanil came to repent for his crimes."
   },
@@ -13580,10 +13420,11 @@
     "stats": {
       "feather_falling": 2,
       "reflexes": 1,
-      "unbreakable": 1,
       "regeneration": 4,
+      "unbreakable": 1,
       "agility": 8,
-      "max_health_percent": -10
+      "max_health_percent": -10,
+      "speed_percent": 10
     },
     "lore": "As his actions caught up to his legend,\nZanil came to repent for his crimes."
   },
@@ -13604,10 +13445,11 @@
     "stats": {
       "feather_falling": 2,
       "reflexes": 1,
-      "unbreakable": 1,
       "regeneration": 5,
+      "unbreakable": 1,
       "agility": 8,
-      "max_health_percent": -10
+      "max_health_percent": -10,
+      "speed_percent": 10
     },
     "lore": "As his actions caught up to his legend,\nZanil came to repent for his crimes."
   },
@@ -18177,10 +18019,10 @@
     "release_status": "public",
     "type": "Leggings",
     "stats": {
-      "unbreaking": 4,
-      "inure": 1,
-      "blast_protection": 2,
       "adaptability": 1,
+      "blast_protection": 2,
+      "inure": 1,
+      "unbreaking": 4,
       "projectile_damage_percent": 12,
       "magic_damage_percent": 12,
       "agility": 5
@@ -19588,17 +19430,21 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Stargazer's Glasses",
-    "power": 1,
+    "power": 4,
     "base_item": "Clock",
     "release_status": "public",
     "stats": {
-      "sharpshooter_stack_projectile_speed_percent": {
+      "sharpshooter_enhancement_split_arrow_bounces_flat": {
         "locked": false,
         "value": 1
       },
-      "sharpshooter_stacks_on_miss_flat": {
+      "sharpshooter_enhancement_split_arrow_damage_amplifier_percent": {
         "locked": false,
-        "value": -1
+        "value": 10
+      },
+      "sharpshooter_enhancement_split_arrow_range_percent": {
+        "locked": false,
+        "value": 40
       }
     },
     "type": "Charm",
@@ -22926,10 +22772,10 @@
     "type": "Crossbow",
     "stats": {
       "quick_charge": 3,
-      "wind_aspect": 2,
       "unbreaking": 3,
-      "projectile_damage_base": 5,
-      "projectile_speed_base": 2
+      "wind_aspect": 2,
+      "projectile_speed_base": 2,
+      "projectile_damage_base": 7
     },
     "lore": "As fierce winds are heard\nin the distance, you only hope\nthat maybe, all was meant to be."
   },
@@ -23153,7 +22999,7 @@
       "projectile_speed_base": 1.5,
       "thorns_flat": 4,
       "knockback_resistance_flat": 4,
-      "projectile_damage_base": 21
+      "projectile_damage_base": 23.5
     },
     "lore": "The Vedha took the last of Hycenea's lingering\nfury to craft an elegy for her fallen sisters.\nShe would bury their memory, and begin anew."
   },
@@ -23242,7 +23088,7 @@
       "retrieval": 3,
       "unbreaking": 5,
       "projectile_speed_base": 1,
-      "projectile_damage_base": 7
+      "projectile_damage_base": 9
     },
     "lore": "To speak for the dead, one must\nlearn their tongue."
   },
@@ -23550,7 +23396,7 @@
       "unbreaking": 3,
       "projectile_speed_base": 1.5,
       "magic_damage_percent": 10,
-      "projectile_damage_base": 16.5
+      "projectile_damage_base": 17.5
     },
     "lore": "The final eye gazes down from the heavens,\nunmoved by the desperate pleas from the\ndevout for mercy."
   },
@@ -23576,7 +23422,7 @@
       "unbreaking": 3,
       "projectile_speed_base": 1.5,
       "magic_damage_percent": 14,
-      "projectile_damage_base": 17
+      "projectile_damage_base": 18
     },
     "lore": "The final eye gazes down from the heavens,\nunmoved by the desperate pleas from the\ndevout for mercy."
   },
@@ -23602,7 +23448,7 @@
       "unbreaking": 4,
       "projectile_speed_base": 1.5,
       "magic_damage_percent": 14,
-      "projectile_damage_base": 17
+      "projectile_damage_base": 18
     },
     "lore": "The final eye gazes down from the heavens,\nunmoved by the desperate pleas from the\ndevout for mercy."
   },
@@ -23628,7 +23474,7 @@
       "unbreaking": 5,
       "projectile_speed_base": 1.5,
       "magic_damage_percent": 18,
-      "projectile_damage_base": 17.5
+      "projectile_damage_base": 18.5
     },
     "lore": "The final eye gazes down from the heavens,\nunmoved by the desperate pleas from the\ndevout for mercy."
   },
@@ -23725,10 +23571,10 @@
     "type": "Crossbow",
     "stats": {
       "quick_charge": 2,
-      "regicide": 2,
+      "regicide": 3,
       "unbreaking": 4,
       "projectile_speed_base": 1.2,
-      "projectile_damage_base": 20
+      "projectile_damage_base": 22
     },
     "lore": "Reality moves differently in the darkest\nof depths. Sometimes it twists into\nsomething... else."
   },
@@ -23749,13 +23595,13 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "regicide": 2,
+      "point_blank": 5,
       "quick_charge": 1,
+      "regicide": 2,
       "thunder_aspect": 4,
       "unbreaking": 3,
-      "point_blank": 5,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 20
+      "projectile_damage_base": 20,
+      "projectile_speed_base": 0.9
     },
     "lore": "The gears and wheels spin with a high-pitched\nwhine. Energy crackles in every divet,\nevery pore. The gun itself yearns to\nbe fired."
   },
@@ -23776,13 +23622,13 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "regicide": 2,
+      "point_blank": 5,
       "quick_charge": 1,
+      "regicide": 2,
       "thunder_aspect": 5,
       "unbreaking": 3,
-      "point_blank": 5,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 21
+      "projectile_damage_base": 21,
+      "projectile_speed_base": 0.9
     },
     "lore": "The gears and wheels spin with a high-pitched\nwhine. Energy crackles in every divet,\nevery pore. The gun itself yearns to\nbe fired."
   },
@@ -23803,13 +23649,13 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "regicide": 2,
+      "point_blank": 5,
       "quick_charge": 1,
+      "regicide": 2,
       "thunder_aspect": 5,
       "unbreaking": 3,
-      "point_blank": 5,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 22.5
+      "projectile_damage_base": 22.5,
+      "projectile_speed_base": 0.9
     },
     "lore": "The gears and wheels spin with a high-pitched\nwhine. Energy crackles in every divet,\nevery pore. The gun itself yearns to\nbe fired."
   },
@@ -23830,13 +23676,13 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "regicide": 3,
+      "point_blank": 5,
       "quick_charge": 1,
+      "regicide": 3,
       "thunder_aspect": 5,
       "unbreaking": 4,
-      "point_blank": 5,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 23.5
+      "projectile_damage_base": 23.5,
+      "projectile_speed_base": 0.9
     },
     "lore": "The gears and wheels spin with a high-pitched\nwhine. Energy crackles in every divet,\nevery pore. The gun itself yearns to\nbe fired."
   },
@@ -23857,13 +23703,13 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "regicide": 3,
+      "point_blank": 6,
       "quick_charge": 1,
+      "regicide": 3,
       "thunder_aspect": 5,
       "unbreaking": 5,
-      "point_blank": 6,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 23.5
+      "projectile_damage_base": 23.5,
+      "projectile_speed_base": 0.9
     },
     "lore": "The gears and wheels spin with a high-pitched\nwhine. Energy crackles in every divet,\nevery pore. The gun itself yearns to\nbe fired."
   },
@@ -23887,7 +23733,7 @@
       "quick_charge": 3,
       "projectile_speed_base": 0.6,
       "speed_percent": -15,
-      "projectile_damage_base": 4
+      "projectile_damage_base": 6
     },
     "lore": "With the mountain of coal laying before you,\nthe excess has to be used up somehow..."
   },
@@ -24020,8 +23866,8 @@
       "mending": 1,
       "multishot": 1,
       "quick_charge": 2,
-      "projectile_speed_base": 1.5,
-      "projectile_damage_base": 23
+      "projectile_damage_base": 23,
+      "projectile_speed_base": 1
     },
     "lore": "Dreams naturally desire to coalesce\ninto a greater whole, but their bonds\nare weak and frail. If it could hold\nthem together, it could create a\nworld unto itself."
   },
@@ -24048,8 +23894,8 @@
       "mending": 1,
       "multishot": 1,
       "quick_charge": 2,
-      "projectile_speed_base": 1.5,
-      "projectile_damage_base": 23.5
+      "projectile_damage_base": 23.5,
+      "projectile_speed_base": 1
     },
     "lore": "Dreams naturally desire to coalesce\ninto a greater whole, but their bonds\nare weak and frail. If it could hold\nthem together, it could create a\nworld unto itself."
   },
@@ -24076,8 +23922,8 @@
       "mending": 1,
       "multishot": 1,
       "quick_charge": 2,
-      "projectile_speed_base": 2,
-      "projectile_damage_base": 24
+      "projectile_damage_base": 24,
+      "projectile_speed_base": 1.3
     },
     "lore": "Dreams naturally desire to coalesce\ninto a greater whole, but their bonds\nare weak and frail. If it could hold\nthem together, it could create a\nworld unto itself."
   },
@@ -24233,7 +24079,7 @@
     "stats": {
       "multishot": 1,
       "piercing": 2,
-      "point_blank": 1,
+      "point_blank": 2,
       "quick_charge": 3,
       "two_handed": 1,
       "unbreaking": 5,
@@ -24436,9 +24282,10 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "bleeding": 4,
-      "curse_of_shrapnel": 2,
-      "regeneration": 1,
+      "bleeding": 5,
+      "curse_of_shrapnel": 3,
+      "piercing": 2,
+      "regeneration": 2,
       "unbreaking": 4,
       "projectile_speed_base": 1,
       "projectile_damage_base": 34
@@ -24462,9 +24309,10 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "bleeding": 4,
-      "curse_of_shrapnel": 2,
-      "regeneration": 1,
+      "bleeding": 5,
+      "curse_of_shrapnel": 3,
+      "piercing": 3,
+      "regeneration": 2,
       "unbreaking": 5,
       "projectile_speed_base": 1,
       "projectile_damage_base": 35
@@ -24488,9 +24336,10 @@
     "release_status": "public",
     "type": "Crossbow",
     "stats": {
-      "bleeding": 4,
-      "curse_of_shrapnel": 2,
-      "regeneration": 2,
+      "bleeding": 5,
+      "curse_of_shrapnel": 3,
+      "piercing": 3,
+      "regeneration": 3,
       "unbreaking": 6,
       "projectile_speed_base": 1,
       "projectile_damage_base": 35
@@ -24542,11 +24391,11 @@
     "stats": {
       "fire_aspect": 2,
       "multishot": 1,
-      "point_blank": 3,
+      "point_blank": 4,
       "punch": 1,
       "unbreaking": 3,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 29
+      "projectile_damage_base": 29,
+      "projectile_speed_base": 0.7
     },
     "lore": "Wrenched from the towers of the Masked\nfortress, the massive ballista fires\narrows of raw iron, sure to demolish\nanything in its path."
   },
@@ -24569,11 +24418,11 @@
     "stats": {
       "fire_aspect": 2,
       "multishot": 1,
-      "point_blank": 3,
+      "point_blank": 4,
       "punch": 1,
       "unbreaking": 4,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 30
+      "projectile_damage_base": 30,
+      "projectile_speed_base": 0.7
     },
     "lore": "Wrenched from the towers of the Masked\nfortress, the massive ballista fires\narrows of raw iron, sure to demolish\nanything in its path."
   },
@@ -24596,11 +24445,11 @@
     "stats": {
       "fire_aspect": 2,
       "multishot": 1,
-      "point_blank": 4,
+      "point_blank": 5,
       "punch": 1,
       "unbreaking": 5,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 30
+      "projectile_damage_base": 30,
+      "projectile_speed_base": 0.7
     },
     "lore": "Wrenched from the towers of the Masked\nfortress, the massive ballista fires\narrows of raw iron, sure to demolish\nanything in its path."
   },
@@ -24979,8 +24828,8 @@
       "quick_charge": 3,
       "retrieval": 3,
       "unbreaking": 3,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 12
+      "projectile_damage_base": 12,
+      "projectile_speed_base": 0.8
     },
     "lore": "A weapon dredged from the deepest trenches\nof the Arunara Ocean. Who - or what - could\nhave lost it down there?"
   },
@@ -25006,8 +24855,8 @@
       "quick_charge": 3,
       "retrieval": 3,
       "unbreaking": 3,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 13
+      "projectile_damage_base": 14,
+      "projectile_speed_base": 0.8
     },
     "lore": "A weapon dredged from the deepest trenches\nof the Arunara Ocean. Who - or what - could\nhave lost it down there?"
   },
@@ -25033,8 +24882,8 @@
       "quick_charge": 3,
       "retrieval": 3,
       "unbreaking": 4,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 13
+      "projectile_damage_base": 14,
+      "projectile_speed_base": 0.8
     },
     "lore": "A weapon dredged from the deepest trenches\nof the Arunara Ocean. Who - or what - could\nhave lost it down there?"
   },
@@ -25060,8 +24909,8 @@
       "quick_charge": 3,
       "retrieval": 3,
       "unbreaking": 5,
-      "projectile_speed_base": 1,
-      "projectile_damage_base": 13
+      "projectile_damage_base": 14,
+      "projectile_speed_base": 0.8
     },
     "lore": "A weapon dredged from the deepest trenches\nof the Arunara Ocean. Who - or what - could\nhave lost it down there?"
   },
@@ -27193,7 +27042,7 @@
       "projectile_protection": 2,
       "trivium": 2,
       "speed_percent": 10,
-      "armor": 10
+      "armor": 9
     },
     "lore": "Lady Morgan designed this pelt as a fashionable\nalternative to the traditional hunter garb. It bears\ntufts of fur and quilted, luxurious leather."
   },
@@ -27219,7 +27068,7 @@
       "projectile_protection": 2,
       "trivium": 2,
       "speed_percent": 10,
-      "armor": 11
+      "armor": 10
     },
     "lore": "Lady Morgan designed this pelt as a fashionable\nalternative to the traditional hunter garb. It bears\ntufts of fur and quilted, luxurious leather."
   },
@@ -30795,7 +30644,7 @@
     "region": "Ring",
     "tier": "Base",
     "name": "Swift Charm of Precision",
-    "power": 1,
+    "power": 2,
     "base_item": "Ender Eye",
     "release_status": "public",
     "stats": {
@@ -32069,21 +31918,17 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Intrepid Stare",
-    "power": 1,
+    "power": 4,
     "base_item": "Fire Charge",
     "release_status": "public",
     "stats": {
-      "parting_shot_cooldown_percent": {
-        "locked": true,
-        "value": -25
-      },
-      "parting_shot_threshold_percent": {
+      "sharpshooter_stack_damage_percent": {
         "locked": false,
-        "value": 55
+        "value": 0.8
       },
-      "parting_shot_reveal_vulnerability_amplifier_percent": {
+      "sharpshooter_stack_decay_time_flat": {
         "locked": false,
-        "value": 10
+        "value": -4.65
       }
     },
     "type": "Charm",
@@ -44663,24 +44508,42 @@
     "stats": {
       "volley_damage_percent": {
         "locked": false,
-        "value": 80
+        "value": 15
       },
       "volley_piercing_flat": {
         "locked": false,
         "value": 1
       },
-      "volley_cooldown_percent": {
-        "locked": false,
-        "value": 25
+      "volley_arrows_flat": {
+        "locked": true,
+        "value": 4
       },
-      "volley_charges_flat": {
-        "locked": false,
-        "value": -1
+      "volley_cooldown_percent": {
+        "locked": true,
+        "value": 20
       }
     },
     "type": "Charm",
     "class_name": "Scout",
     "lore": "A grip tightened. Hands thrust forth.\nMuscles tensed as the purview of\npursuit was stained by endless blood."
+  },
+  "Healing Syringe": {
+    "location": "Alchemy Labs",
+    "locationId": "labs",
+    "mmlore": [
+      "Allows for instant drinking of Healing Vials",
+      "and Minor Healing Vials inside the injector.",
+      "<gray>Right Click in inventory to open.",
+      "<gray>Operated using Left Button while in main hand."
+    ],
+    "region": "Valley",
+    "tier": "Unique",
+    "name": "Healing Syringe",
+    "base_item": "Gray Shulker Box",
+    "release_status": "public",
+    "type": "Misc",
+    "stats": {},
+    "lore": "Allows for instant drinking of Healing Vials\nand Minor Healing Vials inside the injector.\nRight Click in inventory to open.\nOperated using Left Button while in main hand."
   },
   "Tesseract of Death": {
     "location": "Celsian Isles",
@@ -45248,21 +45111,29 @@
     "region": "Ring",
     "tier": "Epic",
     "name": "Quickening Mycosis",
-    "power": 2,
+    "power": 3,
     "base_item": "Gunpowder",
     "release_status": "public",
     "stats": {
-      "rending_razor_cooldown_reduction_amplifier_percent": {
+      "gale_shot_size_percent": {
         "locked": false,
-        "value": 20
+        "value": 15
       },
-      "rending_razor_range_percent": {
+      "gale_shot_flat_damage_percent": {
         "locked": false,
-        "value": 30
+        "value": 70
       },
-      "rending_razor_travel_speed_percent": {
+      "gale_shot_damage_multiplier_percent": {
         "locked": false,
-        "value": 30
+        "value": 70
+      },
+      "gale_shot_full_effectiveness_range_flat": {
+        "locked": false,
+        "value": -2
+      },
+      "gale_shot_falloff_range_flat": {
+        "locked": false,
+        "value": -3
       }
     },
     "type": "Charm",
@@ -52859,7 +52730,7 @@
     "stats": {
       "rending_razor_damage_percent": {
         "locked": false,
-        "value": 30
+        "value": 15
       },
       "rending_razor_size_percent": {
         "locked": false,
@@ -58691,10 +58562,6 @@
         "value": 25
       },
       "shrapnel_bomb_cooldown_percent": {
-        "locked": false,
-        "value": -25
-      },
-      "shrapnel_bomb_damage_percent": {
         "locked": false,
         "value": -25
       },
@@ -74679,17 +74546,17 @@
     "base_item": "Lightning Rod",
     "release_status": "public",
     "stats": {
-      "shrapnel_bomb_enhancement_damage_percent": {
-        "locked": false,
-        "value": 25
-      },
       "shrapnel_bomb_enhancement_radius_percent": {
+        "locked": false,
+        "value": 100
+      },
+      "shrapnel_bomb_enhancement_damage_percent": {
         "locked": false,
         "value": 50
       },
-      "shrapnel_bomb_radius_percent": {
-        "locked": false,
-        "value": -25
+      "shrapnel_bomb_damage_percent": {
+        "locked": true,
+        "value": -100
       }
     },
     "type": "Charm",
@@ -76564,17 +76431,17 @@
     "base_item": "Mud Brick Wall",
     "release_status": "public",
     "stats": {
-      "volley_multishot_duration_flat": {
-        "locked": false,
-        "value": 2
-      },
       "volley_cooldown_percent": {
         "locked": false,
-        "value": -25
+        "value": -15
       },
       "volley_damage_percent": {
         "locked": false,
-        "value": -25
+        "value": 25
+      },
+      "volley_arrows_flat": {
+        "locked": true,
+        "value": -3
       }
     },
     "type": "Charm",
@@ -76989,23 +76856,23 @@
     "base_item": "Music Disc Stal",
     "release_status": "public",
     "stats": {
+      "predator_strike_cooldown_percent": {
+        "locked": true,
+        "value": -25
+      },
       "predator_strike_splinter_cooldown_reduction_multiplier_percent": {
         "locked": true,
-        "value": 57.5
-      },
-      "predator_strike_splinter_radius_percent": {
-        "locked": false,
-        "value": 50
+        "value": 72.5
       },
       "predator_strike_damage_percent": {
-        "locked": false,
-        "value": -60
+        "locked": true,
+        "value": -20
       },
       "predator_strike_splinter_cone_percent": {
         "locked": false,
         "value": -40
       },
-      "quiver_storm_predator_strike_arrow_recharge_flat": {
+      "predator_strike_quiver_storm_arrows_flat": {
         "locked": false,
         "value": -2
       }
@@ -77698,9 +77565,10 @@
     "release_status": "public",
     "type": "Offhand",
     "stats": {
-      "regeneration": 2,
-      "armor": 3,
-      "magic_damage_percent": 28
+      "magic_protection": 1,
+      "regeneration": 1,
+      "magic_damage_percent": 30,
+      "armor": 4
     },
     "lore": "A mere ageless existence doesn't prevent\none from passing through the veil."
   },
@@ -77963,7 +77831,7 @@
     "region": "Ring",
     "tier": "Epic",
     "name": "Harrakfar's Roar",
-    "power": 1,
+    "power": 3,
     "base_item": "Nether Star",
     "release_status": "public",
     "stats": {
@@ -77982,10 +77850,6 @@
       "wind_bomb_duration_flat": {
         "locked": false,
         "value": 3
-      },
-      "wind_bomb_cooldown_percent": {
-        "locked": false,
-        "value": 25
       }
     },
     "type": "Charm",
@@ -78295,21 +78159,21 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Starseeker's Emblem",
-    "power": 3,
+    "power": 1,
     "base_item": "Nether Star",
     "release_status": "public",
     "stats": {
-      "gale_shot_count_flat": {
+      "slipstream_player_damage_amplifier_percent": {
         "locked": false,
-        "value": 1
+        "value": 4
       },
-      "gale_shot_ability_requirement_flat": {
+      "slipstream_mob_damage_amplifier_percent": {
         "locked": false,
-        "value": 1
+        "value": 2
       },
-      "gale_shot_landing_requirement_flat": {
+      "slipstream_speed_amplifier_percent": {
         "locked": false,
-        "value": 1
+        "value": 5
       }
     },
     "type": "Charm",
@@ -95312,8 +95176,8 @@
         "value": 1
       },
       "hunting_companion_healing_percent": {
-        "locked": false,
-        "value": -50
+        "locked": true,
+        "value": -35
       },
       "hunting_companion_damage_percent": {
         "locked": false,
@@ -96952,25 +96816,37 @@
     "base_item": "Red Dye",
     "release_status": "public",
     "stats": {
-      "steel_trap_stagger_duration_flat": {
+      "steel_trap_bleed_flat": {
         "locked": false,
-        "value": 1
+        "value": 4
       },
       "steel_trap_radius_percent": {
         "locked": false,
-        "value": 50
+        "value": 100
       },
       "steel_trap_trigger_radius_percent": {
         "locked": false,
-        "value": 50
+        "value": 100
       },
       "steel_trap_vulnerability_amplifier_percent": {
         "locked": false,
-        "value": 10
+        "value": 15
+      },
+      "steel_trap_cooldown_percent": {
+        "locked": false,
+        "value": -25
+      },
+      "steel_trap_damage_percent": {
+        "locked": false,
+        "value": 35
       },
       "steel_trap_priming_duration_percent": {
         "locked": false,
         "value": 33
+      },
+      "steel_trap_charges_flat": {
+        "locked": true,
+        "value": -1
       }
     },
     "type": "Charm",
@@ -97610,21 +97486,25 @@
     "base_item": "Red Wool",
     "release_status": "public",
     "stats": {
-      "parting_shot_dummy_damage_percent": {
-        "locked": false,
-        "value": 50
+      "lockdown_shots_flat": {
+        "locked": true,
+        "value": -2
       },
-      "parting_shot_radius_percent": {
+      "lockdown_duration_per_shot_percent": {
         "locked": false,
-        "value": 50
+        "value": -75
       },
-      "parting_shot_dummy_stun_duration_flat": {
+      "lockdown_damage_percent": {
         "locked": false,
-        "value": 2
+        "value": 120
       },
-      "parting_shot_dummy_health_percent": {
+      "lockdown_initial_charge_time_percent": {
         "locked": false,
-        "value": -50
+        "value": -75
+      },
+      "lockdown_cooldown_percent": {
+        "locked": false,
+        "value": -25
       }
     },
     "type": "Charm",
@@ -97720,21 +97600,17 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Bloodhound's Crest",
-    "power": 4,
+    "power": 2,
     "base_item": "Redstone",
     "release_status": "public",
     "stats": {
+      "quiver_storm_arrow_delay_percent": {
+        "locked": false,
+        "value": -25
+      },
       "quiver_storm_max_stacks_flat": {
         "locked": false,
-        "value": 3
-      },
-      "quiver_storm_predator_strike_arrow_recharge_flat": {
-        "locked": false,
-        "value": 3
-      },
-      "quiver_storm_lockdown_arrow_recharge_flat": {
-        "locked": false,
-        "value": 1
+        "value": 2
       }
     },
     "type": "Charm",
@@ -104663,11 +104539,11 @@
     "release_status": "public",
     "type": "Snowball",
     "stats": {
-      "ice_aspect": 2,
+      "ice_aspect": 1,
       "infinity": 1,
       "throw_rate_base": 0.5,
       "projectile_speed_base": 1,
-      "projectile_damage_base": 11
+      "projectile_damage_base": 10
     },
     "lore": "Sometimes the tiniest bit of festive cheer takes root,\ngrowing into a strand of pure imagination."
   },
@@ -113774,25 +113650,17 @@
     "region": "Ring",
     "tier": "Rare",
     "name": "Blade of the Sealed",
-    "power": 2,
+    "power": 4,
     "base_item": "Stone Sword",
     "release_status": "public",
     "stats": {
-      "steel_trap_charges_flat": {
-        "locked": false,
-        "value": 2
-      },
-      "steel_trap_damage_percent": {
-        "locked": false,
-        "value": -25
-      },
-      "steel_trap_stagger_duration_percent": {
+      "steel_trap_priming_duration_percent": {
         "locked": false,
         "value": -100
       },
-      "steel_trap_cooldown_percent": {
-        "locked": true,
-        "value": 75
+      "steel_trap_stagger_duration_percent": {
+        "locked": false,
+        "value": -50
       }
     },
     "type": "Charm",
@@ -115483,9 +115351,9 @@
     "release_status": "public",
     "type": "Offhand Sword",
     "stats": {
-      "unbreakable": 1,
       "reflexes": 2,
       "technique": 2,
+      "unbreakable": 1,
       "attack_damage_percent": 25,
       "agility": 2.5
     },
@@ -117012,7 +116880,7 @@
       },
       "tactical_maneuver_stagger_duration_flat": {
         "locked": false,
-        "value": 1
+        "value": 0.5
       }
     },
     "type": "Charm",
@@ -117645,21 +117513,21 @@
     "region": "Ring",
     "tier": "Epic",
     "name": "Bouncing Billiards",
-    "power": 3,
+    "power": 4,
     "base_item": "Sunflower",
     "release_status": "public",
     "stats": {
       "steel_trap_tether_damage_flat": {
         "locked": false,
-        "value": 20
+        "value": 16
       },
       "steel_trap_tether_range_flat": {
         "locked": false,
         "value": 20
       },
-      "steel_trap_duration_flat": {
+      "steel_trap_charges_flat": {
         "locked": false,
-        "value": 3
+        "value": 2
       },
       "steel_trap_priming_duration_percent": {
         "locked": false,
@@ -118083,9 +117951,13 @@
         "locked": false,
         "value": 1
       },
-      "lockdown_initial_charge_time_percent": {
+      "lockdown_max_distance_percent": {
         "locked": false,
-        "value": -40
+        "value": 25
+      },
+      "lockdown_duration_per_shot_percent": {
+        "locked": false,
+        "value": 25
       }
     },
     "type": "Charm",
@@ -118248,7 +118120,8 @@
     "mmlore": [
       "<gray>Stores picked up arrows, and uses",
       "<gray>stored arrows to shoot bows and crossbows.",
-      "Press <key:key.use/> while in your inventory to open."
+      "Press <key:key.use/> while in your inventory to open.",
+      "Press <key:key.swapOffhand/> to deposit all your arrows."
     ],
     "region": "Valley",
     "tier": "Rare",
@@ -118257,7 +118130,7 @@
     "release_status": "public",
     "type": "Misc",
     "stats": {},
-    "lore": "Stores picked up arrows, and uses\nstored arrows to shoot bows and crossbows.\nPress  while in your inventory to open."
+    "lore": "Stores picked up arrows, and uses\nstored arrows to shoot bows and crossbows.\nPress  while in your inventory to open.\nPress  to deposit all your arrows."
   },
   "Chillwind Bolt (tipped_arrow)": {
     "location": "Monarch's Cozy Casino",
@@ -118685,7 +118558,8 @@
     "mmlore": [
       "<gray>Stores picked up arrows, and uses",
       "<gray>stored arrows to shoot bows and crossbows.",
-      "Press <key:key.use/> while in your inventory to open."
+      "Press <key:key.use/> while in your inventory to open.",
+      "Press <key:key.swapOffhand/> to deposit all your arrows."
     ],
     "region": "Valley",
     "tier": "Unique",
@@ -118694,7 +118568,7 @@
     "release_status": "public",
     "type": "Misc",
     "stats": {},
-    "lore": "Stores picked up arrows, and uses\nstored arrows to shoot bows and crossbows.\nPress  while in your inventory to open."
+    "lore": "Stores picked up arrows, and uses\nstored arrows to shoot bows and crossbows.\nPress  while in your inventory to open.\nPress  to deposit all your arrows."
   },
   "Se'tin": {
     "location": "Forsworn Sanctum",
@@ -118740,7 +118614,8 @@
       "Connected by Ekah to the source of",
       "Ta'Eldim's hot springs, imbuing picked",
       "up arrows with their properties.",
-      "<gray>Press <key:key.use/> while in your inventory to open."
+      "<gray>Press <key:key.use/> while in your inventory to open.",
+      "<gray>Press <key:key.swapOffhand/> to deposit all your arrows."
     ],
     "region": "Valley",
     "tier": "Artifact",
@@ -118749,7 +118624,7 @@
     "release_status": "public",
     "type": "Misc",
     "stats": {},
-    "lore": "Connected by Ekah to the source of\nTa'Eldim's hot springs, imbuing picked\nup arrows with their properties.\nPress  while in your inventory to open."
+    "lore": "Connected by Ekah to the source of\nTa'Eldim's hot springs, imbuing picked\nup arrows with their properties.\nPress  while in your inventory to open.\nPress  to deposit all your arrows."
   },
   "Shulker Dart": {
     "location": "Celsian Isles",
@@ -119135,7 +119010,7 @@
     "region": "Ring",
     "tier": "Base",
     "name": "Swift Gale Charm",
-    "power": 1,
+    "power": 2,
     "base_item": "Tnt",
     "release_status": "public",
     "stats": {
@@ -119454,7 +119329,7 @@
       "attack_speed_base": 1.2,
       "knockback_resistance_flat": 2,
       "attack_damage_base": 16.5,
-      "projectile_damage_base": 25
+      "projectile_damage_base": 23
     },
     "lore": "Intricate carvings mar the handle of the\nenormous spear, claiming that a beast\nfeasts steadily beneath the waves."
   },
@@ -119483,7 +119358,7 @@
       "attack_speed_base": 1.2,
       "knockback_resistance_flat": 2,
       "attack_damage_base": 17.5,
-      "projectile_damage_base": 25.5
+      "projectile_damage_base": 23.5
     },
     "lore": "Intricate carvings mar the handle of the\nenormous spear, claiming that a beast\nfeasts steadily beneath the waves."
   },
@@ -119512,7 +119387,7 @@
       "attack_speed_base": 1.2,
       "knockback_resistance_flat": 2,
       "attack_damage_base": 18,
-      "projectile_damage_base": 26
+      "projectile_damage_base": 24
     },
     "lore": "Intricate carvings mar the handle of the\nenormous spear, claiming that a beast\nfeasts steadily beneath the waves."
   },
@@ -119541,7 +119416,7 @@
       "throw_rate_base": 2,
       "attack_speed_base": 1.2,
       "attack_damage_base": 18.5,
-      "projectile_damage_base": 27
+      "projectile_damage_base": 25
     },
     "lore": "Intricate carvings mar the handle of the\nenormous spear, claiming that a beast\nfeasts steadily beneath the waves."
   },
@@ -119577,13 +119452,13 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
-      "unbreaking": 2,
       "fire_aspect": 2,
+      "unbreaking": 2,
       "attack_damage_base": 12,
       "attack_speed_base": 1.3,
-      "projectile_damage_base": 24,
       "projectile_speed_base": 0.8,
-      "throw_rate_base": 0.8
+      "throw_rate_base": 0.8,
+      "projectile_damage_base": 21
     },
     "lore": "A replica of a cursed but powerful spear.\nSmall wisps of flame dance around the tip."
   },
@@ -119607,7 +119482,7 @@
       "attack_speed_base": 1.3,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
-      "projectile_damage_base": 23
+      "projectile_damage_base": 20
     },
     "lore": "A replica of a cursed but powerful spear.\nCold air emanates from the handle."
   },
@@ -119632,7 +119507,7 @@
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
       "speed_percent": 10,
-      "projectile_damage_base": 23
+      "projectile_damage_base": 20
     },
     "lore": "A replica of a cursed but powerful spear.\nStatic energy surrounds you as you hold it."
   },
@@ -119745,11 +119620,11 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
-      "unbreaking": 1,
       "point_blank": 3,
+      "unbreaking": 1,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.9,
-      "projectile_damage_base": 23.5
+      "projectile_damage_base": 21
     }
   },
   "Divine Brush": {
@@ -119990,11 +119865,11 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
-      "unbreaking": 1,
       "point_blank": 2,
+      "unbreaking": 1,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
-      "projectile_damage_base": 21
+      "projectile_damage_base": 20
     }
   },
   "Gargantuan Harpoon": {
@@ -120287,9 +120162,9 @@
       "unbreaking": 4,
       "attack_speed_base": 1.2,
       "throw_rate_base": 0.6,
-      "projectile_speed_base": 1.2,
       "attack_damage_base": 19.5,
-      "projectile_damage_base": 29
+      "projectile_damage_base": 29,
+      "projectile_speed_base": 1
     },
     "lore": "A sharpened pike coated in blood, guts, and\nmatted fur. The Norvigut recognized only\nstrength and brutality down here."
   },
@@ -120315,8 +120190,8 @@
       "attack_damage_base": 20,
       "attack_speed_base": 1.2,
       "throw_rate_base": 0.6,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 30
+      "projectile_damage_base": 30,
+      "projectile_speed_base": 1
     },
     "lore": "A sharpened pike coated in blood, guts, and\nmatted fur. The Norvigut recognized only\nstrength and brutality down here."
   },
@@ -120342,8 +120217,8 @@
       "attack_damage_base": 20.5,
       "attack_speed_base": 1.2,
       "throw_rate_base": 0.6,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 31
+      "projectile_damage_base": 31,
+      "projectile_speed_base": 1
     },
     "lore": "A sharpened pike coated in blood, guts, and\nmatted fur. The Norvigut recognized only\nstrength and brutality down here."
   },
@@ -120369,8 +120244,8 @@
       "attack_damage_base": 21,
       "attack_speed_base": 1.2,
       "throw_rate_base": 0.6,
-      "projectile_speed_base": 1.2,
-      "projectile_damage_base": 32
+      "projectile_damage_base": 32,
+      "projectile_speed_base": 1
     },
     "lore": "A sharpened pike coated in blood, guts, and\nmatted fur. The Norvigut recognized only\nstrength and brutality down here."
   },
@@ -120710,12 +120585,12 @@
     "type": "Trident",
     "stats": {
       "magic_protection": 2,
-      "reverb": 2,
+      "reverb": 1,
       "thunder_aspect": 2,
       "unbreaking": 7,
-      "projectile_speed_base": 1.6,
-      "projectile_damage_base": 25,
-      "throw_rate_base": 1
+      "throw_rate_base": 1,
+      "projectile_damage_base": 24,
+      "projectile_speed_base": 1
     },
     "lore": "Through the power of Inversion, the\nTemple had been unleashed from the\nconfines of Phyrrys. Within slept an\nancient evil, one that could only be\ntamed with a power strong enough to\nsplit the sky..."
   },
@@ -120739,12 +120614,12 @@
     "type": "Trident",
     "stats": {
       "magic_protection": 2,
-      "reverb": 2,
+      "reverb": 1,
       "thunder_aspect": 2,
       "unbreaking": 7,
-      "projectile_speed_base": 1.6,
-      "projectile_damage_base": 26,
-      "throw_rate_base": 1
+      "throw_rate_base": 1,
+      "projectile_damage_base": 25,
+      "projectile_speed_base": 1
     },
     "lore": "Through the power of Inversion, the\nTemple had been unleashed from the\nconfines of Phyrrys. Within slept an\nancient evil, one that could only be\ntamed with a power strong enough to\nsplit the sky..."
   },
@@ -120768,12 +120643,12 @@
     "type": "Trident",
     "stats": {
       "magic_protection": 2,
-      "reverb": 3,
+      "reverb": 2,
       "thunder_aspect": 3,
       "unbreaking": 7,
-      "projectile_speed_base": 1.6,
-      "projectile_damage_base": 26,
-      "throw_rate_base": 1
+      "throw_rate_base": 1,
+      "projectile_damage_base": 25,
+      "projectile_speed_base": 1
     },
     "lore": "Through the power of Inversion, the\nTemple had been unleashed from the\nconfines of Phyrrys. Within slept an\nancient evil, one that could only be\ntamed with a power strong enough to\nsplit the sky..."
   },
@@ -120794,7 +120669,7 @@
     "stats": {
       "earth_aspect": 2,
       "punch": 2,
-      "quake": 2,
+      "quake": 3,
       "unbreaking": 2,
       "throw_rate_base": 0.5,
       "projectile_speed_base": 0.5,
@@ -120881,13 +120756,13 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
-      "unbreaking": 2,
+      "fire_aspect": 1,
       "point_blank": 3,
       "thunder_aspect": 5,
-      "fire_aspect": 1,
+      "unbreaking": 2,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.9,
-      "projectile_damage_base": 16.5
+      "projectile_damage_base": 14.5
     },
     "lore": "As the realms grew ever closer, even\nthe most harmonious sought an\nend to the suffering."
   },
@@ -120931,12 +120806,12 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
+      "ice_aspect": 2,
       "unbreaking": 4,
       "wind_aspect": 2,
-      "ice_aspect": 2,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
-      "projectile_damage_base": 28
+      "projectile_damage_base": 26
     },
     "lore": "The great storm of the Silvari empire\nwould end here. Smothered and drowned\nin these watery depths."
   },
@@ -120956,12 +120831,12 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
+      "ice_aspect": 2,
       "unbreaking": 5,
       "wind_aspect": 2,
-      "ice_aspect": 2,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
-      "projectile_damage_base": 28.5
+      "projectile_damage_base": 26.5
     },
     "lore": "The great storm of the Silvari empire\nwould end here. Smothered and drowned\nin these watery depths."
   },
@@ -120981,12 +120856,12 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
+      "ice_aspect": 2,
       "unbreaking": 5,
       "wind_aspect": 2,
-      "ice_aspect": 2,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
-      "projectile_damage_base": 29
+      "projectile_damage_base": 27
     },
     "lore": "The great storm of the Silvari empire\nwould end here. Smothered and drowned\nin these watery depths."
   },
@@ -121006,12 +120881,12 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
+      "ice_aspect": 2,
       "unbreaking": 6,
       "wind_aspect": 2,
-      "ice_aspect": 2,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
-      "projectile_damage_base": 29.5
+      "projectile_damage_base": 27.5
     },
     "lore": "The great storm of the Silvari empire\nwould end here. Smothered and drowned\nin these watery depths."
   },
@@ -121031,12 +120906,12 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
+      "ice_aspect": 2,
       "unbreaking": 7,
       "wind_aspect": 2,
-      "ice_aspect": 2,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 0.8,
-      "projectile_damage_base": 30
+      "projectile_damage_base": 28
     },
     "lore": "The great storm of the Silvari empire\nwould end here. Smothered and drowned\nin these watery depths."
   },
@@ -121054,10 +120929,11 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
-      "unbreaking": 2,
-      "projectile_damage_base": 24,
+      "abyssal": 2,
+      "unbreaking": 4,
       "projectile_speed_base": 0.8,
-      "throw_rate_base": 1
+      "throw_rate_base": 1,
+      "projectile_damage_base": 21
     },
     "lore": "Like the flowing of a tide, nature\ncoming to our side."
   },
@@ -121124,11 +121000,11 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
-      "unbreaking": 2,
       "point_blank": 2,
+      "unbreaking": 2,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 1,
-      "projectile_damage_base": 23
+      "projectile_damage_base": 20.5
     }
   },
   "Twisted Pike-0": {
@@ -121153,8 +121029,8 @@
       "unbreaking": 4,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 1.6,
-      "projectile_damage_base": 14.5,
-      "speed_percent": 8
+      "speed_percent": 8,
+      "projectile_damage_base": 13.5
     },
     "lore": "Though warped and bent, the iron stands\nguard. A protective aura cloaks the\nspear. Silver, untarnished."
   },
@@ -121180,8 +121056,8 @@
       "unbreaking": 5,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 1.7,
-      "projectile_damage_base": 15,
-      "speed_percent": 10
+      "speed_percent": 10,
+      "projectile_damage_base": 14
     },
     "lore": "Though warped and bent, the iron stands\nguard. A protective aura cloaks the\nspear. Silver, untarnished."
   },
@@ -121207,8 +121083,8 @@
       "unbreaking": 5,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 1.7,
-      "projectile_damage_base": 15.5,
-      "speed_percent": 12
+      "speed_percent": 12,
+      "projectile_damage_base": 14.5
     },
     "lore": "Though warped and bent, the iron stands\nguard. A protective aura cloaks the\nspear. Silver, untarnished."
   },
@@ -121234,8 +121110,8 @@
       "unbreaking": 6,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 1.8,
-      "projectile_damage_base": 16,
-      "speed_percent": 15
+      "speed_percent": 15,
+      "projectile_damage_base": 15
     },
     "lore": "Though warped and bent, the iron stands\nguard. A protective aura cloaks the\nspear. Silver, untarnished."
   },
@@ -121261,8 +121137,8 @@
       "unbreaking": 7,
       "projectile_speed_base": 0.8,
       "throw_rate_base": 1.8,
-      "projectile_damage_base": 17,
-      "speed_percent": 15
+      "speed_percent": 15,
+      "projectile_damage_base": 16
     },
     "lore": "Though warped and bent, the iron stands\nguard. A protective aura cloaks the\nspear. Silver, untarnished."
   },
@@ -121319,28 +121195,6 @@
     "stats": {},
     "lore": "* Quest Item *\n#QAFI02"
   },
-  "Hasty Charm of Escape": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Hasty Charm of Escape",
-    "power": 2,
-    "base_item": "Tripwire Hook",
-    "release_status": "public",
-    "stats": {
-      "parting_shot_cooldown_percent": {
-        "locked": false,
-        "value": -10
-      },
-      "parting_shot_recoil_strength_percent": {
-        "locked": false,
-        "value": 15
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
-  },
   "Key : Myriad's Safe": {
     "name": "Key : Myriad's Safe",
     "base_item": "Tripwire Hook",
@@ -121361,24 +121215,6 @@
     "type": "Misc",
     "stats": {},
     "lore": "A magical key that unlocks the office\nof a mage council member.\n* Quest Item *\n#Q225I06"
-  },
-  "Lesser Charm of Escape": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Lesser Charm of Escape",
-    "power": 1,
-    "base_item": "Tripwire Hook",
-    "release_status": "public",
-    "stats": {
-      "parting_shot_cooldown_percent": {
-        "locked": false,
-        "value": -10
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
   },
   "Mineshaft Key": {
     "mmlore": [
@@ -121412,28 +121248,6 @@
     "type": "Misc",
     "stats": {},
     "lore": "A key that would be useful in Mistport's market,\nwere there anything left of it...\nTaking this item outside of the dungeon\nwill instead drop it in the dungeon.\n* DG Key 2-2 *"
-  },
-  "Sedated Charm of Escape": {
-    "location": "Architect's Ring",
-    "locationId": "ring",
-    "region": "Ring",
-    "tier": "Base",
-    "name": "Sedated Charm of Escape",
-    "power": 2,
-    "base_item": "Tripwire Hook",
-    "release_status": "public",
-    "stats": {
-      "parting_shot_cooldown_percent": {
-        "locked": false,
-        "value": -10
-      },
-      "parting_shot_radius_percent": {
-        "locked": false,
-        "value": 25
-      }
-    },
-    "type": "Charm",
-    "class_name": "Scout"
   },
   "Smuggler's Key (tripwire_hook)": {
     "location": "King's Valley",
@@ -125856,7 +125670,7 @@
     "stats": {
       "ailment_fragility": 2,
       "curse_of_pestilence": 2,
-      "decay": 18,
+      "decay": 23,
       "infection": 2,
       "mending": 1,
       "unbreaking": 10,
@@ -125882,8 +125696,8 @@
     "stats": {
       "ailment_fragility": 2,
       "curse_of_pestilence": 2,
-      "decay": 22,
-      "infection": 2,
+      "decay": 25,
+      "infection": 3,
       "mending": 1,
       "unbreaking": 10,
       "attack_speed_base": 1.4,
@@ -128025,6 +127839,10 @@
     "stats": {}
   },
   "Starvation": {
+    "location": "Hexfall",
+    "locationId": "hexfall",
+    "region": "Ring",
+    "name": "Starvation",
     "base_item": "Written Book",
     "release_status": "public",
     "type": "Written Book",
@@ -129163,7 +128981,7 @@
       },
       "sage's_insight_stack_trigger_threshold_flat": {
         "locked": false,
-        "value": 4
+        "value": 6
       }
     },
     "type": "Charm",
