@@ -7422,11 +7422,11 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
-      "unbreaking": 2,
-      "point_blank": 8,
       "ice_aspect": 2,
-      "projectile_damage_base": 14,
-      "projectile_speed_base": 0.6
+      "point_blank": 8,
+      "unbreaking": 2,
+      "projectile_speed_base": 0.6,
+      "projectile_damage_base": 15
     },
     "lore": "When their strength was understood,\nthey began to grow. Centuries. Aeons.\nA forever legion."
   },
@@ -7717,12 +7717,12 @@
     "release_status": "public",
     "type": "Bow",
     "stats": {
-      "unbreaking": 2,
-      "divine_aura": 1,
       "decay": 3,
-      "speed_percent": -10,
-      "projectile_speed_base": 0.8,
-      "projectile_damage_base": 15
+      "divine_aura": 1,
+      "unbreaking": 2,
+      "projectile_damage_base": 15,
+      "speed_percent": -15,
+      "projectile_speed_base": 0.7
     },
     "lore": "All living beings have venom in their souls.\nOnly the purest adventurer can withstand it."
   },
@@ -23113,7 +23113,7 @@
       "retrieval": 3,
       "unbreaking": 5,
       "projectile_speed_base": 1,
-      "projectile_damage_base": 7
+      "projectile_damage_base": 9
     },
     "lore": "Wicked glyphs are carved into the blasphemous\nartillery, luring prey to their dreadful demise."
   },
@@ -24594,10 +24594,10 @@
     "type": "Crossbow",
     "stats": {
       "quick_charge": 2,
-      "regicide": 2,
+      "regicide": 3,
       "unbreaking": 4,
       "projectile_speed_base": 1.2,
-      "projectile_damage_base": 20
+      "projectile_damage_base": 22
     },
     "lore": "What value is there in reality when nothing\nneeds to follow those rules?"
   },
@@ -27303,10 +27303,10 @@
     "type": "Pickaxe",
     "stats": {
       "drilling": 1,
-      "wind_aspect": 2,
-      "eruption": 2,
-      "mending": 1,
       "efficiency": 2,
+      "eruption": 2,
+      "unbreaking": 1,
+      "wind_aspect": 2,
       "attack_damage_base": 4,
       "attack_speed_base": 1.2,
       "speed_percent": 10
@@ -27330,10 +27330,10 @@
     "type": "Pickaxe",
     "stats": {
       "drilling": 2,
-      "wind_aspect": 2,
-      "eruption": 2,
-      "mending": 1,
       "efficiency": 2,
+      "eruption": 2,
+      "unbreaking": 1,
+      "wind_aspect": 2,
       "attack_damage_base": 4,
       "attack_speed_base": 1.2,
       "speed_percent": 10
@@ -35071,7 +35071,7 @@
       "<dark_gray>All in the service of the great Architect."
     ],
     "region": "Ring",
-    "tier": "Trophy",
+    "tier": "Legacy",
     "name": "Uriddan's Eternal Call (A18)",
     "base_item": "Goat Horn",
     "release_status": "public",
@@ -91268,39 +91268,6 @@
     },
     "lore": "\"Produced in the McWorthy estate in 31 AV.\"\nIt seems that the rich can find their way\nto the Ring as well."
   },
-  "Might of the Stag": {
-    "location": "Coalrupted Sierhaven",
-    "locationId": "koal",
-    "mmlore": [
-      "<bold><yellow>Taking this item outside of the dungeon",
-      "<bold><yellow>will instead drop it in the dungeon."
-    ],
-    "region": "Valley",
-    "tier": "Key",
-    "name": "Might of the Stag",
-    "effects": [
-      {
-        "EffectDuration": 9600,
-        "EffectStrength": 0.3,
-        "EffectType": "BlastResistance"
-      },
-      {
-        "EffectDuration": 4800,
-        "EffectStrength": 2,
-        "EffectType": "MeleeDamageNegate"
-      },
-      {
-        "EffectDuration": 4800,
-        "EffectStrength": 0.15,
-        "EffectType": "damage"
-      }
-    ],
-    "base_item": "Potion",
-    "release_status": "public",
-    "type": "Consumable",
-    "stats": {},
-    "lore": "Taking this item outside of the dungeon\nwill instead drop it in the dungeon."
-  },
   "Miner's Brew": {
     "location": "King's Valley Overworld",
     "locationId": "overworld1",
@@ -120456,10 +120423,11 @@
     "release_status": "public",
     "type": "Trident",
     "stats": {
-      "unbreaking": 2,
-      "projectile_damage_base": 24,
+      "abyssal": 2,
+      "unbreaking": 4,
       "projectile_speed_base": 0.8,
-      "throw_rate_base": 1
+      "throw_rate_base": 1,
+      "projectile_damage_base": 21
     },
     "lore": "Like the stirring of the elements, power\nrushes to our side."
   },
