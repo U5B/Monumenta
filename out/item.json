@@ -37588,6 +37588,58 @@
     "type": "Misc",
     "stats": {}
   },
+  "Filigree Vestment-3": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "3",
+    "mmlore": [
+      "<dark_gray>Fashioned from tiny, glistening metal rings",
+      "<dark_gray>that seem to not reflect the current action,",
+      "<dark_gray>but of a death that is only foretold in whispers."
+    ],
+    "region": "Ring",
+    "tier": "Rare",
+    "name": "Filigree Vestment",
+    "base_item": "Golden Chestplate",
+    "release_status": "public",
+    "type": "Chestplate",
+    "stats": {
+      "aftershock": 2,
+      "aptitude": 1,
+      "feather_falling": 3,
+      "first_strike": 2,
+      "unbreaking": 22,
+      "speed_percent": 10,
+      "armor": 9
+    },
+    "lore": "Fashioned from tiny, glistening metal rings\nthat seem to not reflect the current action,\nbut of a death that is only foretold in whispers."
+  },
+  "Filigree Vestment-4": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "4",
+    "mmlore": [
+      "<dark_gray>Fashioned from tiny, glistening metal rings",
+      "<dark_gray>that seem to not reflect the current action,",
+      "<dark_gray>but of a death that is only foretold in whispers."
+    ],
+    "region": "Ring",
+    "tier": "Artifact",
+    "name": "Filigree Vestment",
+    "base_item": "Golden Chestplate",
+    "release_status": "public",
+    "type": "Chestplate",
+    "stats": {
+      "aftershock": 3,
+      "aptitude": 1,
+      "feather_falling": 3,
+      "first_strike": 2,
+      "unbreaking": 25,
+      "speed_percent": 10,
+      "armor": 9
+    },
+    "lore": "Fashioned from tiny, glistening metal rings\nthat seem to not reflect the current action,\nbut of a death that is only foretold in whispers."
+  },
   "Flameborn Runeplate": {
     "location": "The Scourge of Lunacy",
     "locationId": "cyan",
@@ -43191,6 +43243,58 @@
       "agility": 6
     },
     "lore": "The first to fall will be the King.\nThe Empire will follow."
+  },
+  "Legion of Light-3": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "3",
+    "mmlore": [
+      "<dark_gray>Each swing of this sword sounds a trumpet,",
+      "<dark_gray>a blast to remind the enemy to fear the",
+      "<dark_gray>impending legion."
+    ],
+    "region": "Ring",
+    "tier": "Rare",
+    "name": "Legion of Light",
+    "base_item": "Golden Sword",
+    "release_status": "public",
+    "type": "Mainhand Sword",
+    "stats": {
+      "fire_aspect": 2,
+      "first_strike": 2,
+      "reverb": 3,
+      "thunder_aspect": 2,
+      "unbreaking": 50,
+      "attack_speed_base": 1,
+      "attack_damage_base": 20.5
+    },
+    "lore": "Each swing of this sword sounds a trumpet,\na blast to remind the enemy to fear the\nimpending legion."
+  },
+  "Legion of Light-4": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "4",
+    "mmlore": [
+      "<dark_gray>Each swing of this sword sounds a trumpet,",
+      "<dark_gray>a blast to remind the enemy to fear the",
+      "<dark_gray>impending legion."
+    ],
+    "region": "Ring",
+    "tier": "Artifact",
+    "name": "Legion of Light",
+    "base_item": "Golden Sword",
+    "release_status": "public",
+    "type": "Mainhand Sword",
+    "stats": {
+      "fire_aspect": 2,
+      "first_strike": 2,
+      "reverb": 4,
+      "thunder_aspect": 2,
+      "unbreaking": 55,
+      "attack_speed_base": 1,
+      "attack_damage_base": 21
+    },
+    "lore": "Each swing of this sword sounds a trumpet,\na blast to remind the enemy to fear the\nimpending legion."
   },
   "Light of Salvation": {
     "location": "Arena of Terth",
@@ -53599,6 +53703,60 @@
       "max_health_flat": 2
     },
     "lore": "Unmoving, yet unrusted, there is an\nelegance to tranquility earned. There\nis a power to patience."
+  },
+  "Marble Greaves-3": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "3",
+    "mmlore": [
+      "<dark_gray>Armor crafted from a heavy stone, which",
+      "<dark_gray>somehow rests comfortably when worn.",
+      "<dark_gray>Magic gently hums through the stone, of a",
+      "<dark_gray>power that evades recognition."
+    ],
+    "region": "Ring",
+    "tier": "Rare",
+    "name": "Marble Greaves",
+    "base_item": "Iron Leggings",
+    "release_status": "public",
+    "type": "Leggings",
+    "stats": {
+      "inure": 1,
+      "melee_protection": 1,
+      "mending": 1,
+      "unbreaking": 1,
+      "agility": 10,
+      "speed_percent": 5,
+      "attack_damage_percent": 5
+    },
+    "lore": "Armor crafted from a heavy stone, which\nsomehow rests comfortably when worn.\nMagic gently hums through the stone, of a\npower that evades recognition."
+  },
+  "Marble Greaves-4": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "4",
+    "mmlore": [
+      "<dark_gray>Armor crafted from a heavy stone, which",
+      "<dark_gray>somehow rests comfortably when worn.",
+      "<dark_gray>Magic gently hums through the stone, of a",
+      "<dark_gray>power that evades recognition."
+    ],
+    "region": "Ring",
+    "tier": "Artifact",
+    "name": "Marble Greaves",
+    "base_item": "Iron Leggings",
+    "release_status": "public",
+    "type": "Leggings",
+    "stats": {
+      "inure": 1,
+      "melee_protection": 1,
+      "mending": 1,
+      "unbreaking": 1,
+      "agility": 10,
+      "attack_damage_percent": 10,
+      "speed_percent": 10
+    },
+    "lore": "Armor crafted from a heavy stone, which\nsomehow rests comfortably when worn.\nMagic gently hums through the stone, of a\npower that evades recognition."
   },
   "Midat Greaves": {
     "location": "Architect's Ring",
@@ -104391,6 +104549,62 @@
       "projectile_speed_base": 2,
       "projectile_damage_base": 6
     }
+  },
+  "Seraphic Heart-3": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "3",
+    "mmlore": [
+      "<dark_gray>This is unlike any heart you've ever seen.",
+      "<dark_gray>It doesn't so much beat as it does phase",
+      "<dark_gray>rhythmically in and out of existence.",
+      "<dark_gray>You don't want to let go, but it almost insists..."
+    ],
+    "region": "Ring",
+    "tier": "Rare",
+    "name": "Seraphic Heart",
+    "base_item": "Snowball",
+    "release_status": "public",
+    "type": "Snowball",
+    "stats": {
+      "explosive": 2,
+      "fire_aspect": 2,
+      "inferno": 3,
+      "infinity": 1,
+      "scorch": 4,
+      "projectile_speed_base": 1.5,
+      "throw_rate_base": 0.4,
+      "projectile_damage_base": 24
+    },
+    "lore": "This is unlike any heart you've ever seen.\nIt doesn't so much beat as it does phase\nrhythmically in and out of existence.\nYou don't want to let go, but it almost insists..."
+  },
+  "Seraphic Heart-4": {
+    "location": "The Celestial Zenith",
+    "locationId": "zenith",
+    "masterwork": "4",
+    "mmlore": [
+      "<dark_gray>This is unlike any heart you've ever seen.",
+      "<dark_gray>It doesn't so much beat as it does phase",
+      "<dark_gray>rhythmically in and out of existence.",
+      "<dark_gray>You don't want to let go, but it almost insists..."
+    ],
+    "region": "Ring",
+    "tier": "Artifact",
+    "name": "Seraphic Heart",
+    "base_item": "Snowball",
+    "release_status": "public",
+    "type": "Snowball",
+    "stats": {
+      "explosive": 2,
+      "fire_aspect": 2,
+      "inferno": 4,
+      "infinity": 1,
+      "scorch": 4,
+      "projectile_speed_base": 1.5,
+      "throw_rate_base": 0.4,
+      "projectile_damage_base": 25
+    },
+    "lore": "This is unlike any heart you've ever seen.\nIt doesn't so much beat as it does phase\nrhythmically in and out of existence.\nYou don't want to let go, but it almost insists..."
   },
   "Silverscale Razor-1": {
     "location": "Star Point",
