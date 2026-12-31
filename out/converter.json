@@ -1,187 +1,277 @@
 {
   "quest": {
-    "externalcorruption": "assisteddreaming",
-    "galengarde": "ringaroundtherose",
-    "sleepingshadows": "cureforinsomnia",
-    "ofmushroomsandmagic": "galengarde",
-    "asiriusproblem": "behindthestarlitshroud",
-    "forwhomthebelltolls": "chantryofrepentance",
-    "aunioncross": "externalcorruption",
-    "scientistsofsteelmeldiii": "galengarde",
-    "unraveled": "ofmushroomsandmagic",
-    "centuremlost": "unconventionalmethods",
-    "defyinggravity": "starlessnight",
-    "assisteddreaming": "cureforinsomnia",
-    "acharmingproposition": "portmanteau",
-    "portmanteau": "ringaroundtherose",
-    "silentknight": "rowantree",
-    "aunioncross2": "aunioncross",
-    "norvigutouille": "chantryofrepentance",
-    "newantium": "ringaroundtherose",
-    "praetorerstrike": "cureforinsomnia",
-    "cureforinsomnia": "newantium",
-    "unconventionalmethods": "keeperagents",
-    "rowantree": "ringaroundtherose",
-    "hisfaithfulservant": "galengarde",
-    "behindthestarlitshroud": "chantryofrepentance",
-    "sporetalcombat": "unraveled",
-    "intothewoods": "portmanteau",
-    "remnantsoftheempire": "chantryofrepentance",
-    "starlessnight": "asiriusproblem",
-    "keeperagents": "praetorerstrike",
-    "chantryofrepentance": "ringaroundtherose",
-    "lightsbeyond": "starriestnight",
-    "unveiled": "siegeofhighwatch",
-    "buriedblade": "bandittroubles",
-    "tlaxantroubles": "taeldim",
-    "wuhl": "sierhaven",
-    "supplyanddemand": "sierhaven",
-    "taeldim": "heroreturn",
-    "fountainofmiracles": "farr",
-    "snowmanleftbehind": "sierhaven",
-    "thescoutscodex": "sierhaven",
-    "castingforhelp": "sierhaven",
-    "acrownofmadness": "acrownofmajesty",
-    "dishtodiefor": "lowtide",
-    "lostinmymind": "farr",
-    "clearasglass": "nelfinescurse",
-    "thesalmon": "lowtide",
-    "baneofthebakers": "sierhaven",
-    "farr": "heroreturn",
-    "acrewtoremember": "sierhaven",
-    "apigculiarproblem": "acrownofmadness",
-    "crazycupidlove": "sierhaven",
-    "missingpet": "farr",
-    "astudyincrimsontwo": "astudyincrimsonone",
-    "starriestnight": "oceangate",
-    "bandittroubles": "sierhaven",
-    "theeldersscrolls": "unveiled",
-    "outerdemons": "lowtide",
-    "astudyincrimsonone": "memoriesofbattle",
-    "acrownofmajesty": "sierhaven",
-    "pyromania": "farr",
-    "alittlespark": "sierhaven",
-    "creeperjuice": "sierhaven",
-    "starrynight": "nyr",
-    "finishedbusiness": "sierhaven",
-    "siegeofhighwatch": "sonsoftheforest",
-    "starriernight": "starrynight",
-    "truegenius": "thecrystalconnection",
-    "ofmonksandmagic": "mageslegacy",
-    "oceangate": "heroreturn",
-    "sierhaven": "heroreturn",
-    "flashinthepan": "sierhaven",
-    "burningbright": "oceangate",
-    "missingsoldiers": "bandittroubles",
-    "timetoreflect": "taeldim",
-    "nyr": "heroreturn",
-    "thecrystalconnection": "tlaxantroubles",
-    "cluckedup": "nyr",
-    "nelfinescurse": "sierhaven",
-    "allthatremains": "intothinair",
-    "halidssong": "taeldim",
-    "avaultofglass": "bandittroubles",
-    "theplague": "nyr",
-    "mageslegacy": "sierhaven",
-    "lieoftheigor": "nyr",
-    "abeastofabook": "farr",
-    "highwatch": "heroreturn",
-    "arclightandroyalblue": "sierhaven",
-    "truergenius": "truegenius",
-    "intothinair": "starriestnight",
-    "lowtide": "heroreturn",
-    "glooperduper": "mageslegacy",
-    "memoriesofbattle": "sierhaven",
-    "sonsoftheforest": "ofmonksandmagic",
-    "masterofall": "masterofone",
-    "deservedrest": "frostgate",
-    "astrokeofgenius": "ashamanslament",
-    "longwaydown": "alnera",
-    "pyreandprejudice": "steelmeld",
-    "vitalneeds": "mistport",
-    "healthfulnetworking": "asimplefavor",
-    "guardingtheguarded": "lostinthedark",
-    "theroostercrowsatmidnight": "nightroost",
-    "anunexpectedlesson": "anunlikelypartnership",
-    "primevalcreations3": "primevalcreations2",
-    "lifeisoftheessence": "guardingtheguarded",
-    "bloodybanquet": "frostgate",
-    "asunkenfeeling": "mistport",
-    "guildingblocks": "alostcause",
-    "anunlikelypartnership": "mistport",
-    "bringhimbaack": "wispervale",
-    "alnera": "voyageofdiscovery",
-    "outwithabang": "wispervale",
-    "unyieldingpotential": "deathsswiftness",
-    "woof100": "woof50",
-    "thedoctorsorders": "lifeisoftheessence",
-    "oldermagic": "anotherworldlyhunt",
-    "woof50": "woof10",
-    "scientistsofsteelmeld2": "scientistsofsteelmeld1",
-    "lostinthedark": "oldermagic",
-    "molta": "voyageofdiscovery",
-    "primevalcreations013": "primevalcreations6",
-    "ashamanslament": "healthfulnetworking",
-    "theendchimes": "mistport",
-    "overdoomed": "wispervale",
-    "amerchantswoe": "rahkeri",
-    "risforreprisal": "kingdomoflies",
-    "kingdomoflies": "bleedingproof",
-    "nightroost": "voyageofdiscovery",
-    "wispervale": "voyageofdiscovery",
+    "purtrefactionandpurification": "whatlieswithin",
     "theforeignsoldier": "mistport",
-    "primevalcreations6": "primevalcreations5",
-    "fableddestiny": "frostgate",
-    "treasureofthepast": "alnera",
-    "analcoholicaccord": "raidingparty",
-    "primevalcreations2": "primevalcreations1",
     "fishybusiness": "mistport",
-    "stablemastersrequest": "molta",
-    "alricslegacy": "nightroost",
-    "woof": "molta",
-    "borrowedtime": "heretherebedragons",
-    "scientistsofsteelmeld1": "steelmeld",
-    "asimplefavor": "thedoctorsorders",
-    "heretherebedragons": "risforreprisal",
-    "primevalcreations39": "primevalcreations3",
-    "bleedingproof": "theforeignsoldier",
-    "flockandkey": "theroostercrowsatmidnight",
-    "frostgate": "voyageofdiscovery",
-    "sabotage": "rahkeri",
-    "primevalcreations4": "primevalcreations39",
-    "tenthousandbets": "wispervale",
-    "alichinthesystem": "breachpoint",
-    "woof10": "woof",
-    "wizardsapprentice": "analcoholicaccord",
-    "dealbreaker": "amerchantswoe",
-    "primevalcreations5": "primevalcreations4",
-    "aimingforsuccess": "purtrefactionandpurification",
-    "treasureforthefuture": "treasureofthepast",
-    "breachpoint": "voyageofdiscovery",
-    "atoweringobjective": "masterofall",
-    "primevalcreations1": "alnera",
-    "whatlieswithin": "atoweringobjective",
+    "ashamanslament": "healthfulnetworking",
+    "outwithabang": "wispervale",
+    "fableddestiny": "frostgate",
+    "kingdomoflies": "bleedingproof",
     "steelmeld": "voyageofdiscovery",
-    "rahkeri": "voyageofdiscovery",
+    "wispervale": "voyageofdiscovery",
+    "alichinthesystem": "breachpoint",
+    "nightroost": "voyageofdiscovery",
+    "deservedrest": "frostgate",
+    "guildingblocks": "alostcause",
+    "asunkenfeeling": "mistport",
+    "primevalcreations5": "primevalcreations4",
     "anotherworldlyhunt": "unyieldingpotential",
-    "xenophobia": "wizardsapprentice",
+    "amerchantswoe": "rahkeri",
+    "analcoholicaccord": "raidingparty",
+    "overdoomed": "wispervale",
+    "woof": "molta",
+    "atoweringobjective": "masterofall",
+    "woof10": "woof",
+    "sabotage": "rahkeri",
+    "astrokeofgenius": "ashamanslament",
+    "primevalcreations1": "alnera",
+    "treasureofthepast": "alnera",
+    "treasureforthefuture": "treasureofthepast",
+    "anunlikelypartnership": "mistport",
+    "theroostercrowsatmidnight": "nightroost",
+    "lostinthedark": "oldermagic",
+    "scientistsofsteelmeld2": "scientistsofsteelmeld1",
+    "primevalcreations4": "primevalcreations39",
+    "aimingforsuccess": "purtrefactionandpurification",
+    "oldermagic": "anotherworldlyhunt",
+    "healthfulnetworking": "asimplefavor",
+    "bringhimbaack": "wispervale",
+    "frostgate": "voyageofdiscovery",
+    "risforreprisal": "kingdomoflies",
+    "theendchimes": "mistport",
+    "bloodybanquet": "frostgate",
+    "mistport": "voyageofdiscovery",
+    "woof100": "woof50",
+    "masterofall": "masterofone",
+    "vitalneeds": "mistport",
+    "unyieldingpotential": "deathsswiftness",
+    "heretherebedragons": "risforreprisal",
+    "longwaydown": "alnera",
+    "rahkeri": "voyageofdiscovery",
+    "masterofone": "mistport",
+    "primevalcreations6": "primevalcreations5",
     "alostcause": "dealbreaker",
     "silverskinned": "alichinthesystem",
-    "raidingparty": "mistport",
-    "mistport": "voyageofdiscovery",
-    "purtrefactionandpurification": "whatlieswithin",
+    "pyreandprejudice": "steelmeld",
+    "primevalcreations2": "primevalcreations1",
+    "xenophobia": "wizardsapprentice",
+    "tenthousandbets": "wispervale",
+    "borrowedtime": "heretherebedragons",
+    "alnera": "voyageofdiscovery",
+    "breachpoint": "voyageofdiscovery",
+    "alricslegacy": "nightroost",
+    "dealbreaker": "amerchantswoe",
+    "woof50": "woof10",
+    "thedoctorsorders": "lifeisoftheessence",
+    "asimplefavor": "thedoctorsorders",
+    "primevalcreations013": "primevalcreations6",
     "deathsswiftness": "aimingforsuccess",
-    "masterofone": "mistport"
+    "molta": "voyageofdiscovery",
+    "primevalcreations39": "primevalcreations3",
+    "raidingparty": "mistport",
+    "wizardsapprentice": "analcoholicaccord",
+    "bleedingproof": "theforeignsoldier",
+    "scientistsofsteelmeld1": "steelmeld",
+    "whatlieswithin": "atoweringobjective",
+    "flockandkey": "theroostercrowsatmidnight",
+    "stablemastersrequest": "molta",
+    "lifeisoftheessence": "guardingtheguarded",
+    "primevalcreations3": "primevalcreations2",
+    "anunexpectedlesson": "anunlikelypartnership",
+    "guardingtheguarded": "lostinthedark",
+    "lieoftheigor": "nyr",
+    "thesalmon": "lowtide",
+    "glooperduper": "mageslegacy",
+    "timetoreflect": "taeldim",
+    "astudyincrimsonone": "memoriesofbattle",
+    "nelfinescurse": "sierhaven",
+    "astudyincrimsontwo": "astudyincrimsonone",
+    "missingpet": "farr",
+    "allthatremains": "intothinair",
+    "avaultofglass": "bandittroubles",
+    "memoriesofbattle": "sierhaven",
+    "pyromania": "farr",
+    "truergenius": "truegenius",
+    "intothinair": "starriestnight",
+    "supplyanddemand": "sierhaven",
+    "taeldim": "heroreturn",
+    "mageslegacy": "sierhaven",
+    "abeastofabook": "farr",
+    "fountainofmiracles": "farr",
+    "finishedbusiness": "sierhaven",
+    "baneofthebakers": "sierhaven",
+    "acrewtoremember": "sierhaven",
+    "siegeofhighwatch": "sonsoftheforest",
+    "acrownofmadness": "acrownofmajesty",
+    "starrynight": "nyr",
+    "starriernight": "starrynight",
+    "acrownofmajesty": "sierhaven",
+    "burningbright": "oceangate",
+    "alittlespark": "sierhaven",
+    "flashinthepan": "sierhaven",
+    "creeperjuice": "sierhaven",
+    "farr": "heroreturn",
+    "castingforhelp": "sierhaven",
+    "thescoutscodex": "sierhaven",
+    "cluckedup": "nyr",
+    "crazycupidlove": "sierhaven",
+    "highwatch": "heroreturn",
+    "theeldersscrolls": "unveiled",
+    "halidssong": "taeldim",
+    "starriestnight": "oceangate",
+    "missingsoldiers": "bandittroubles",
+    "outerdemons": "lowtide",
+    "bandittroubles": "sierhaven",
+    "unveiled": "siegeofhighwatch",
+    "theplague": "nyr",
+    "dishtodiefor": "lowtide",
+    "nyr": "heroreturn",
+    "ofmonksandmagic": "mageslegacy",
+    "clearasglass": "nelfinescurse",
+    "lostinmymind": "farr",
+    "apigculiarproblem": "acrownofmadness",
+    "buriedblade": "bandittroubles",
+    "arclightandroyalblue": "sierhaven",
+    "snowmanleftbehind": "sierhaven",
+    "tlaxantroubles": "taeldim",
+    "thecrystalconnection": "tlaxantroubles",
+    "sierhaven": "heroreturn",
+    "lowtide": "heroreturn",
+    "truegenius": "thecrystalconnection",
+    "sonsoftheforest": "ofmonksandmagic",
+    "oceangate": "heroreturn",
+    "lightsbeyond": "starriestnight",
+    "wuhl": "sierhaven",
+    "assisteddreaming": "cureforinsomnia",
+    "hisfaithfulservant": "galengarde",
+    "cureforinsomnia": "newantium",
+    "praetorerstrike": "cureforinsomnia",
+    "forwhomthebelltolls": "chantryofrepentance",
+    "asiriusproblem": "behindthestarlitshroud",
+    "ofmushroomsandmagic": "galengarde",
+    "centuremlost": "unconventionalmethods",
+    "unraveled": "ofmushroomsandmagic",
+    "aunioncross": "externalcorruption",
+    "scientistsofsteelmeldiii": "galengarde",
+    "silentknight": "rowantree",
+    "defyinggravity": "starlessnight",
+    "behindthestarlitshroud": "chantryofrepentance",
+    "starlessnight": "asiriusproblem",
+    "newantium": "ringaroundtherose",
+    "chantryofrepentance": "ringaroundtherose",
+    "acharmingproposition": "portmanteau",
+    "remnantsoftheempire": "chantryofrepentance",
+    "aunioncross2": "aunioncross",
+    "norvigutouille": "chantryofrepentance",
+    "portmanteau": "ringaroundtherose",
+    "unconventionalmethods": "keeperagents",
+    "rowantree": "ringaroundtherose",
+    "externalcorruption": "assisteddreaming",
+    "intothewoods": "portmanteau",
+    "keeperagents": "praetorerstrike",
+    "galengarde": "ringaroundtherose",
+    "sleepingshadows": "cureforinsomnia",
+    "sporetalcombat": "unraveled"
   },
   "sites": {
-    "r1": {
-      "transmog": {
-        "name": "Transmogrifier",
-        "description": "The Transmogrifier can be used to recycle unwanted items into something more useful! - Transmogrifications require a Power Crystal or greater in order to use. - Four Tier V items give you Pulsating Dust. - Two Rare items give you a random Rare item."
+    "r3": {
+      "casino": {
+        "name": "Sticks and Stones Tavern",
+        "description": "A Casino in an unlikely place, ran by an even more unlikely staff. Every Casino Chip grants a prize, try your hand at obtaining the Epic Consumables!"
+      },
+      "workshop": {
+        "name": "Workshop",
+        "description": "The Workshop is the place where you can repair items, sell tiered items and transmogrify items... all in one spot! - Transmogrifications require scented candles produced and sold by Hagatha. - Four Tier III items gives you Pulsating Shard. - Two Rare Items give you a random Rare Item."
       },
       "patron_shrine": {
-        "name": "Shrine to the Benevolent",
-        "description": "Patrons can activate this shrine to grant buffs to the whole server. and can apply stat tracking to their items at the nearby Sierhaven Tracker. If you wish to change what messages the patron shrine sends you or toggle what effects you want to get, interact with it and select options.  Region 1 Patreon Shrine"
+        "name": "Altar of Altruism",
+        "description": "Patrons can activate this shrine to grant buffs to the whole server. If you wish to change what messages the patron shrine sends you or toggle what effects you want to get, interact with it and select options.  Region 3 Patreon Shrine"
+      },
+      "infusion": {
+        "name": "Infusion Altar",
+        "description": "The technique to imbue power into equipment, will allow you to strengthen your gear and trascend mortal limits."
+      },
+      "fatekeeper": {
+        "name": "Fatekeeper",
+        "description": "Check with the Fatekeeper to determine your destiny. You can change your overworld delve modifiers with the Fatekeeper."
+      },
+      "root": {
+        "name": "The Architect's Ring",
+        "description": "A secluded and isolated land, hidden away from the rest of the world."
+      },
+      "galengarde": {
+        "name": "Galengarde",
+        "description": "A safe haven for the Dichen and capital of the region, established around a colossal tree. Coordinates: ★ x=-304 y=83 z=-655"
+      },
+      "masterworkanvil": {
+        "name": "Masterwork Anvil",
+        "description": "The Masterwork Anvil is a new system to awaken your equipment's true capabilities using rare materials related to the item's origins."
+      },
+      "portmanteau": {
+        "name": "Port Manteau",
+        "description": "A picturesque fishing town on the northern coast of the Wolfswood, overlooked by the capital. Coordinates: ★ x=-458 y=46 z=-916"
+      },
+      "newantium": {
+        "name": "New Antium",
+        "description": "The remnants of a thriving civilization, bound by hunger and haunted by shades. Coordinates: ★ x=-449 y=181 z=-75"
+      },
+      "library": {
+        "name": "Library",
+        "description": "Consult the Seanchaidh to reveal your fate. Come here to obtain a bounty and conquer it for unique rewards!"
+      },
+      "teleport_hub": {
+        "name": "R3 Teleport Hub",
+        "description": "Fast travel to towns, plots, dungeons and more!  Region 3 Teleport Hub"
+      },
+      "academy": {
+        "name": "The Professor",
+        "description": "Here you can select and change your class / specialization at any time. Learn more on how you can further increase your combat capabilities with The Professor via skill enhancements!"
+      }
+    },
+    "r1": {
+      "infusion": {
+        "name": "Infusion Altar",
+        "description": "Hidden away in the city of Ta'Eldim, this sacred altar can make your equipment stronger."
+      },
+      "crafter": {
+        "name": "Crafter",
+        "description": "Guarded by the Tlaxans, these devices allow crafting items that can't be obtained in any other way."
+      },
+      "season_pass": {
+        "name": "Seasonal Pass Hub",
+        "description": "This room serves as the hub for the amazing Seasonal Pass events that are run regularly in Monumenta."
+      },
+      "castle": {
+        "name": "Castle Narsen",
+        "description": "Here you can found or join a guild, purchase a plot, see all our patrons, get info about Team Monumenta, or meet the King of the Narsens."
+      },
+      "teleport_hub": {
+        "name": "The King's Station",
+        "description": "Fast travel to towns, plots, dungeons and more!  Region 1 Teleport Hub"
+      },
+      "casino": {
+        "name": "Rock's Little Casino",
+        "description": "Every Casino Chip grants a prize, some more fabulous than others - none moreso than the Epic King's Warden!"
+      },
+      "city_guide": {
+        "name": "City Guide",
+        "description": "She has maps and survival gear all for free in the Sierhaven plaza, with the P.E.B. Station and the Nexus entrance nearby."
+      },
+      "taeldim": {
+        "name": "Ta'Eldim",
+        "description": "A hidden sanctuary of the Tlaxan people Coordinates: ★ x=480 y=191 z=-349"
+      },
+      "farr": {
+        "name": "Farr",
+        "description": "A Narsen town built from ruins of Tlaxan architecture Coordinates: ★ x=569 y=98 z=189"
+      },
+      "nyr": {
+        "name": "Nyr",
+        "description": "A small town overlooking a scorched battleground Coordinates: ★ x=-141 y=95 z=-79"
+      },
+      "monument": {
+        "name": "The Monument of the Valley",
+        "description": "Five wools with magical properties must be found, one in each of the Region 1 Wool Dungeons. The main goal of Monumenta is to Complete the Monument.  Region 1 Wool Monument"
       },
       "hotsprings": {
         "name": "Hot Springs",
@@ -191,57 +281,41 @@
         "name": "Narsen Academy",
         "description": "Here you may change your class and skills at any time. If you're looking for a quest, Sybil may be able to point you in the right direction."
       },
+      "patron_shrine": {
+        "name": "Shrine to the Benevolent",
+        "description": "Patrons can activate this shrine to grant buffs to the whole server. and can apply stat tracking to their items at the nearby Sierhaven Tracker. If you wish to change what messages the patron shrine sends you or toggle what effects you want to get, interact with it and select options.  Region 1 Patreon Shrine"
+      },
       "herald": {
         "name": "King's Herald",
         "description": "Every day the Herald offers a bounty in a POI. Complete the bounty, then talk to the Herald for your reward. The harder the POI, the better the reward. There are two available bounties a day on weekends."
       },
-      "crafter": {
-        "name": "Crafter",
-        "description": "Guarded by the Tlaxans, these devices allow crafting items that can't be obtained in any other way."
-      },
-      "teleport_hub": {
-        "name": "The King's Station",
-        "description": "Fast travel to towns, plots, dungeons and more!  Region 1 Teleport Hub"
-      },
-      "taeldim": {
-        "name": "Ta'Eldim",
-        "description": "A hidden sanctuary of the Tlaxan people Coordinates: ★ x=480 y=191 z=-349"
-      },
-      "circus": {
-        "name": "Dr Volkamph's Circus",
-        "description": "Trade your Tier 1 through 5 for circus tickets! Save up for animal spawn eggs and the Epic King's Sabatons!"
+      "transmog": {
+        "name": "Transmogrifier",
+        "description": "The Transmogrifier can be used to recycle unwanted items into something more useful! - Transmogrifications require a Power Crystal or greater in order to use. - Four Tier V items give you Pulsating Dust. - Two Rare items give you a random Rare item."
       },
       "root": {
         "name": "The King's Valley",
         "description": "A luxuriant landscape, scarred from a recent war."
       },
-      "city_guide": {
-        "name": "City Guide",
-        "description": "She has maps and survival gear all for free in the Sierhaven plaza, with the P.E.B. Station and the Nexus entrance nearby."
+      "sierhaven": {
+        "name": "Sierhaven",
+        "description": "The shining capital of the King's Valley Coordinates: ★ x=-766 y=107 z=72"
       },
       "ctaz": {
         "name": "C'Taz",
         "description": "A Tlaxan shaman, known for brewing elixirs and potions. Coordinates: ★ x=240 y=78 z=303"
       },
-      "castle": {
-        "name": "Castle Narsen",
-        "description": "Here you can found or join a guild, purchase a plot, see all our patrons, get info about Team Monumenta, or meet the King of the Narsens."
-      },
       "oceangate": {
         "name": "Oceangate",
         "description": "A mighty bastion guarding the route from the Valley Coordinates: ★ x=-1634 y=122 z=98"
       },
-      "casino": {
-        "name": "Rock's Little Casino",
-        "description": "Every Casino Chip grants a prize, some more fabulous than others - none moreso than the Epic King's Warden!"
+      "circus": {
+        "name": "Dr Volkamph's Circus",
+        "description": "Trade your Tier 1 through 5 for circus tickets! Save up for animal spawn eggs and the Epic King's Sabatons!"
       },
-      "infusion": {
-        "name": "Infusion Altar",
-        "description": "Hidden away in the city of Ta'Eldim, this sacred altar can make your equipment stronger."
-      },
-      "sierhaven": {
-        "name": "Sierhaven",
-        "description": "The shining capital of the King's Valley Coordinates: ★ x=-766 y=107 z=72"
+      "highwatch": {
+        "name": "Highwatch",
+        "description": "A fortified keep protecting a mystical structure Coordinates: ★ x=1190 y=137 z=-114"
       },
       "lowtide": {
         "name": "Lowtide",
@@ -250,68 +324,44 @@
       "apartment": {
         "name": "Apartments",
         "description": "For a small amount of XP, you can get three Ender Chest Expansions for all your storage needs. Also the home of the snowman embassy."
-      },
-      "highwatch": {
-        "name": "Highwatch",
-        "description": "A fortified keep protecting a mystical structure Coordinates: ★ x=1190 y=137 z=-114"
-      },
-      "nyr": {
-        "name": "Nyr",
-        "description": "A small town overlooking a scorched battleground Coordinates: ★ x=-141 y=95 z=-79"
-      },
-      "season_pass": {
-        "name": "Seasonal Pass Hub",
-        "description": "This room serves as the hub for the amazing Seasonal Pass events that are run regularly in Monumenta."
-      },
-      "monument": {
-        "name": "The Monument of the Valley",
-        "description": "Five wools with magical properties must be found, one in each of the Region 1 Wool Dungeons. The main goal of Monumenta is to Complete the Monument.  Region 1 Wool Monument"
-      },
-      "farr": {
-        "name": "Farr",
-        "description": "A Narsen town built from ruins of Tlaxan architecture Coordinates: ★ x=569 y=98 z=189"
       }
     },
     "r2": {
+      "root": {
+        "name": "The Celsian Isles",
+        "description": "A large archipelago, split between frost and flame."
+      },
       "breachpoint": {
         "name": "Breachpoint",
         "description": "An underwater outpost built to investigate the depths of the world Coordinates: ★ x=-702 y=10 z=-186"
       },
-      "nightroost": {
-        "name": "Nightroost",
-        "description": "A hilltop village ravaged by a threat still looming Coordinates: ★ x=-1315 y=129 z=513"
+      "rahkeri": {
+        "name": "Rahkeri",
+        "description": "A trade town now used as a vantage point for military operations Coordinates: ★ x=-121 y=166 z=449"
       },
-      "wispervale": {
-        "name": "Wispervale",
-        "description": "A town of magic in a culture where magic is shunned Coordinates: ★ x=-1760 y=132 z=-16"
+      "frostgate": {
+        "name": "Frostgate",
+        "description": "An oceanside citadel and capital of the Chillwind Empire Coordinates: ★ x=-1519 y=98 z=968"
+      },
+      "carnival": {
+        "name": "The Floating Carnival",
+        "description": "Exchange your Tier 2 through Tier 4 items for Carnival Tokens to play minigames and win prizes!"
       },
       "seashelltrader": {
         "name": "Shipwreck Seeker",
         "description": "An avid diver who has built up a collection of relics. He's willing to trade them for Gleaming Seashells."
       },
-      "root": {
-        "name": "The Celsian Isles",
-        "description": "A large archipelago, split between frost and flame."
+      "academy": {
+        "name": "The Teacher's Domain",
+        "description": "Here you can change your class and skills at any time. The Teacher may also help you unlock new abilities to empower your class."
       },
-      "infusion": {
-        "name": "Infusion Altar",
-        "description": "This invention of a long lost civilization will enable you to strengthen your equipment."
+      "alnera": {
+        "name": "Alnera",
+        "description": "The bustling capital of the Ishnir Empire Coordinates: ★ x=352 y=84 z=765"
       },
       "blackmarket": {
         "name": "King Barbossa's Black Market",
         "description": "Find salvage traders from cities across the Isles selling Unique items thought lost.  Region 2 Unique Buybacks"
-      },
-      "monument": {
-        "name": "The Monument of the Isles",
-        "description": "As with before, six powerful Wool blocks must be placed atop this hallowed altar. Scour the dungeons of the Celsian Isles to Complete the Monument!  Region 2 Wool Monument"
-      },
-      "delveinfusion": {
-        "name": "Delve Infusion Station",
-        "description": "A curious machine that allows you to further enhance your equipment."
-      },
-      "mistport": {
-        "name": "Mistport",
-        "description": "A small haven of piracy and lawlessness Coordinates: ★ x=-763 y=84 z=1321"
       },
       "patron_shrine": {
         "name": "Pedestal o' Patrons",
@@ -329,95 +379,45 @@
         "name": "Transmogrifier",
         "description": "The Transmogrifier can be used to recycle unwanted items into something more useful! - Transmogrifications require a Magma Crystal or greater in order to use. - Four Tier V items give you Pulsating Powder. - Two Rare items give you a random Rare item."
       },
-      "teleport_hub": {
-        "name": "Seascour Trading Hub",
-        "description": "Fast travel to towns, plots, dungeons and more!  Region 2 Teleport Hub"
+      "delveinfusion": {
+        "name": "Delve Infusion Station",
+        "description": "A curious machine that allows you to further enhance your equipment."
       },
-      "repairstations": {
-        "name": "Ronevo's Repairs and Recycling",
-        "description": "The dwelling of Repairman Ronevo. You can repair items here, as well as sell tiered items."
+      "monument": {
+        "name": "The Monument of the Isles",
+        "description": "As with before, six powerful Wool blocks must be placed atop this hallowed altar. Scour the dungeons of the Celsian Isles to Complete the Monument!  Region 2 Wool Monument"
       },
-      "academy": {
-        "name": "The Teacher's Domain",
-        "description": "Here you can change your class and skills at any time. The Teacher may also help you unlock new abilities to empower your class."
-      },
-      "frostgate": {
-        "name": "Frostgate",
-        "description": "An oceanside citadel and capital of the Chillwind Empire Coordinates: ★ x=-1519 y=98 z=968"
-      },
-      "carnival": {
-        "name": "The Floating Carnival",
-        "description": "Exchange your Tier 2 through Tier 4 items for Carnival Tokens to play minigames and win prizes!"
+      "mistport": {
+        "name": "Mistport",
+        "description": "A small haven of piracy and lawlessness Coordinates: ★ x=-763 y=84 z=1321"
       },
       "docks": {
         "name": "Mistport Docks",
         "description": "A multitude of ships dock here, including a ship carrying a mystical Seer who can tell you your fate. The dock ships will depart and new ships will lay anchor over time."
       },
-      "rahkeri": {
-        "name": "Rahkeri",
-        "description": "A trade town now used as a vantage point for military operations Coordinates: ★ x=-121 y=166 z=449"
+      "teleport_hub": {
+        "name": "Seascour Trading Hub",
+        "description": "Fast travel to towns, plots, dungeons and more!  Region 2 Teleport Hub"
       },
-      "alnera": {
-        "name": "Alnera",
-        "description": "The bustling capital of the Ishnir Empire Coordinates: ★ x=352 y=84 z=765"
+      "infusion": {
+        "name": "Infusion Altar",
+        "description": "This invention of a long lost civilization will enable you to strengthen your equipment."
       },
       "molta": {
         "name": "Molta",
         "description": "A mining town amidst the ruins of other expeditions Coordinates: ★ x=206 y=103 z=80"
-      }
-    },
-    "r3": {
-      "galengarde": {
-        "name": "Galengarde",
-        "description": "A safe haven for the Dichen and capital of the region, established around a colossal tree. Coordinates: ★ x=-304 y=83 z=-655"
       },
-      "masterworkanvil": {
-        "name": "Masterwork Anvil",
-        "description": "The Masterwork Anvil is a new system to awaken your equipment's true capabilities using rare materials related to the item's origins."
+      "wispervale": {
+        "name": "Wispervale",
+        "description": "A town of magic in a culture where magic is shunned Coordinates: ★ x=-1760 y=132 z=-16"
       },
-      "portmanteau": {
-        "name": "Port Manteau",
-        "description": "A picturesque fishing town on the northern coast of the Wolfswood, overlooked by the capital. Coordinates: ★ x=-458 y=46 z=-916"
+      "nightroost": {
+        "name": "Nightroost",
+        "description": "A hilltop village ravaged by a threat still looming Coordinates: ★ x=-1315 y=129 z=513"
       },
-      "root": {
-        "name": "The Architect's Ring",
-        "description": "A secluded and isolated land, hidden away from the rest of the world."
-      },
-      "infusion": {
-        "name": "Infusion Altar",
-        "description": "The technique to imbue power into equipment, will allow you to strengthen your gear and trascend mortal limits."
-      },
-      "academy": {
-        "name": "The Professor",
-        "description": "Here you can select and change your class / specialization at any time. Learn more on how you can further increase your combat capabilities with The Professor via skill enhancements!"
-      },
-      "newantium": {
-        "name": "New Antium",
-        "description": "The remnants of a thriving civilization, bound by hunger and haunted by shades. Coordinates: ★ x=-449 y=181 z=-75"
-      },
-      "library": {
-        "name": "Library",
-        "description": "Consult the Seanchaidh to reveal your fate. Come here to obtain a bounty and conquer it for unique rewards!"
-      },
-      "workshop": {
-        "name": "Workshop",
-        "description": "The Workshop is the place where you can repair items, sell tiered items and transmogrify items... all in one spot! - Transmogrifications require scented candles produced and sold by Hagatha. - Four Tier III items gives you Pulsating Shard. - Two Rare Items give you a random Rare Item."
-      },
-      "casino": {
-        "name": "Sticks and Stones Tavern",
-        "description": "A Casino in an unlikely place, ran by an even more unlikely staff. Every Casino Chip grants a prize, try your hand at obtaining the Epic Consumables!"
-      },
-      "patron_shrine": {
-        "name": "Altar of Altruism",
-        "description": "Patrons can activate this shrine to grant buffs to the whole server. If you wish to change what messages the patron shrine sends you or toggle what effects you want to get, interact with it and select options.  Region 3 Patreon Shrine"
-      },
-      "fatekeeper": {
-        "name": "Fatekeeper",
-        "description": "Check with the Fatekeeper to determine your destiny. You can change your overworld delve modifiers with the Fatekeeper."
-      },
-      "teleport_hub": {
-        "name": "R3 Teleport Hub",
-        "description": "Fast travel to towns, plots, dungeons and more!  Region 3 Teleport Hub"
+      "repairstations": {
+        "name": "Ronevo's Repairs and Recycling",
+        "description": "The dwelling of Repairman Ronevo. You can repair items here, as well as sell tiered items."
       }
     }
   }
